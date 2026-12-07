@@ -361,3 +361,19 @@ img.app-icon { display: block; object-fit: cover; }
   body.has-mobile-cta #mkn-consent { bottom: 88px; }
 }
 .work-card + .work-sub { margin-top: 40px; }
+
+/* Page tarifs */
+.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.price-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
+.price-card-main { border-color: var(--amethyst); box-shadow: 0 16px 40px -28px var(--amethyst); }
+.price-card h3 { font-size: 24px; font-weight: 700; margin-bottom: 14px; }
+.price-launch { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.price-amount { font-family: var(--font-display); font-size: 34px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.price-tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--coral-text); }
+.price-normal { margin: 4px 0 18px; color: var(--ink-soft); font-size: 15px; }
+.price-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; color: var(--ink-soft); font-size: 15px; }
+.price-list li { padding-left: 22px; position: relative; }
+.price-list li::before { content: "✓"; position: absolute; left: 0; color: var(--coral-text); font-weight: 700; }
+.price-note { margin: 16px 0 0; color: var(--ink-soft); font-size: 14px; }
+.hero-trust a { color: inherit; }
+@media (max-width: 860px) { .price-grid { grid-template-columns: 1fr; } }
