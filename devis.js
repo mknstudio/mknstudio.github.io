@@ -76,7 +76,7 @@
         form.hidden = true;
         sent.hidden = false;
         sent.focus();
-        if (window.gtag) window.gtag("event", "generate_lead");
+        if (window.gtag) window.gtag("event", "generate_lead", { besoin: need.value === "other" ? "autre" : need.value, page: location.pathname });
       })
       .catch(function () {
         error.hidden = false;
