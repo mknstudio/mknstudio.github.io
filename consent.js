@@ -60,7 +60,7 @@
     },
     de: {
       label: "Reichweitenmessung",
-      text: "Diese Website misst ihre Besucherzahlen mit Google Analytics, aber nur mit deiner Zustimmung. Deine Wahl wird 13 Monate lang gespeichert.",
+      text: "Diese Website misst ihre Besucherzahlen mit Google Analytics, aber nur mit Ihrer Zustimmung. Ihre Wahl wird 13 Monate lang gespeichert.",
       more: "Datenschutzerklärung lesen", href: "/de/datenschutz.html", deny: "Ablehnen", accept: "Akzeptieren"
     }
   };
