@@ -1,9 +1,10 @@
-// devis.js — envoi de la demande de devis via Web3Forms (https://web3forms.com).
-// La clé d'accès est publique par conception : elle ne permet que d'envoyer des e-mails vers contact@mknstudio.fr.
-// Tant que la clé n'est pas renseignée, repli sur un e-mail pré-rempli (mailto).
+// devis.js — envoi de la demande de devis via Forminit (https://forminit.com), données hébergées dans l'UE (Irlande).
+// L'identifiant du formulaire est public par conception (mode « Public » de Forminit).
+// Tant que l'identifiant n'est pas renseigné, repli sur un e-mail pré-rempli (mailto).
 (function () {
   "use strict";
-  var ACCESS_KEY = "01f6849f-bbc5-4925-bf52-5b1cdb37cce5"; // clé Web3Forms (publique) → contact@mknstudio.fr
+  var FORM_ID = "uinemq8rc69"; // identifiant du formulaire Forminit → notification sur contact@mknstudio.fr
+  var SDK_URL = "https://forminit.com/sdk/v1/forminit.js";
   var form = document.getElementById("devis-form");
   if (!form) return;
   var need = form.elements.besoin;
@@ -57,28 +58,61 @@
     window.location.href = "mailto:contact@mknstudio.fr?subject=" + encodeURIComponent(d.subject) + "&body=" + encodeURIComponent(body);
   }
 
+  var sdkPromise = null;
+  function loadSdk() {
+    if (window.Forminit) return Promise.resolve();
+    if (!sdkPromise) sdkPromise = new Promise(function (resolve, reject) {
+      var sc = document.createElement("script");
+      sc.src = SDK_URL; sc.async = true;
+      sc.onload = resolve; sc.onerror = reject;
+      document.head.appendChild(sc);
+    });
+    return sdkPromise;
+  }
+
+  function toFormData() {
+    var fd = new FormData();
+    function add(name, value) { value = (value || "").trim(); if (value) fd.append(name, value); }
+    var el = form.elements;
+    // Forminit n'accepte dans les noms que lettres, chiffres, espaces, - . _ et l'apostrophe droite
+    add("fi-sender-fullName", el.nom.value.replace(/[\u2018\u2019\u02BC]/g, "'").replace(/[^\p{L}\p{N} \-._']/gu, " ").replace(/\s+/g, " "));
+    add("fi-sender-email", el.email.value);
+    add("fi-text-entreprise", el.societe.value);
+    add("fi-text-telephone", el.tel.value);
+    add("fi-select-besoin", need.value === "other" ? "Autre : " + otherInput.value : valueOf(need));
+    add("fi-select-langues", valueOf(el.langues));
+    add("fi-select-delai", valueOf(el.delai));
+    add("fi-select-budget", valueOf(el.budget));
+    add("fi-text-projet", el.message.value);
+    add("fi-text-page", location.pathname);
+    return fd;
+  }
+
+  function showSent() {
+    form.hidden = true;
+    sent.hidden = false;
+    sent.focus();
+  }
+
+  var sending = false;
   function viaApi(d) {
-    var payload = { access_key: ACCESS_KEY, subject: d.subject, from_name: "mknstudio.fr", botcheck: form.elements.botcheck.checked };
-    payload.name = form.elements.nom.value.trim();
-    payload.email = form.elements.email.value.trim();
-    d.fields.forEach(function (f) { if (f.name !== "nom" && f.name !== "email") payload[f.label] = f.value; });
+    if (form.elements.botcheck.checked) { showSent(); return; } // robot : on fait semblant
+    if (sending) return;
+    sending = true;
     submitBtn.disabled = true;
     submitBtn.textContent = submitBtn.dataset.sending;
     error.hidden = true;
-    fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(payload)
-    })
-      .then(function (r) { return r.json(); })
+    loadSdk()
+      .then(function () { return new window.Forminit().submit(FORM_ID, toFormData()); })
       .then(function (res) {
-        if (!res.success) throw new Error(res.message);
-        form.hidden = true;
-        sent.hidden = false;
-        sent.focus();
-        if (window.gtag) window.gtag("event", "generate_lead", { besoin: need.value === "other" ? "autre" : need.value, page: location.pathname });
+        if (!res || res.error || !res.data || typeof res.data.hashId !== "string") throw new Error("Envoi impossible");
+        showSent();
+        if (typeof window.plausible === "function") {
+          window.plausible("Demande de devis", { props: { besoin: need.value === "other" ? "autre" : need.value, page: location.pathname } });
+        }
       })
       .catch(function () {
+        sending = false;
         error.hidden = false;
         submitBtn.disabled = false;
         submitBtn.textContent = submitBtn.dataset.label;
@@ -89,7 +123,7 @@
     e.preventDefault();
     if (!form.reportValidity()) return;
     var d = collect();
-    if (/^WEB3FORMS/.test(ACCESS_KEY)) viaMailto(d);
+    if (/^FORMINIT_/.test(FORM_ID)) viaMailto(d);
     else viaApi(d);
   });
 })();

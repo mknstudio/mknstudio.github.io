@@ -18,13 +18,13 @@ document.querySelectorAll('.promo[data-until]').forEach(function (el) {
   if (new Date() > new Date(el.dataset.until + 'T23:59:59')) el.remove();
 });
 
-// Suivi des contacts (GA4) : appels, e-mails, clics vers le devis.
-// gtag n'existe que si le visiteur a accepté la mesure d'audience : sinon, rien n'est envoyé.
+// Suivi des contacts (Plausible, sans cookie) : appels, e-mails, clics vers le devis.
 document.addEventListener("click", function (e) {
   var a = e.target.closest && e.target.closest("a[href]");
-  if (!a || typeof window.gtag !== "function") return;
+  if (!a || typeof window.plausible !== "function") return;
   var href = a.getAttribute("href");
-  if (href.indexOf("tel:") === 0) window.gtag("event", "clic_telephone", { page: location.pathname });
-  else if (href.indexOf("mailto:") === 0) window.gtag("event", "clic_email", { page: location.pathname });
-  else if (/(devis|quote|angebot)\.html$/.test(href)) window.gtag("event", "clic_devis", { page: location.pathname });
+  var props = { props: { page: location.pathname } };
+  if (href.indexOf("tel:") === 0) window.plausible("Clic téléphone", props);
+  else if (href.indexOf("mailto:") === 0) window.plausible("Clic e-mail", props);
+  else if (/(devis|quote|angebot)\.html$/.test(href)) window.plausible("Clic devis", props);
 });
