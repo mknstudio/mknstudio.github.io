@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://mknstudio.fr/</loc><lastmod>2026-12-07</lastmod>
+    <loc>https://mknstudio.fr/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mknstudio.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mknstudio.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://mknstudio.fr/de/"/>
@@ -45,6 +45,10 @@
   <url><loc>https://mknstudio.fr/creation-site-vitrine/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://mknstudio.fr/refonte-site-internet/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://mknstudio.fr/site-internet-artisan/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://mknstudio.fr/tarifs/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://mknstudio.fr/tarifs/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://mknstudio.fr/vitanimo/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://mknstudio.fr/creation-site-internet-obernai/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://mknstudio.fr/creation-site-internet-selestat/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://mknstudio.fr/creation-site-internet-molsheim/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://mknstudio.fr/cgv.html</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
