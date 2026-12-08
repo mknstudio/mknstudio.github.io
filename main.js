@@ -28,3 +28,15 @@ document.addEventListener("click", function (e) {
   else if (href.indexOf("mailto:") === 0) window.plausible("Clic e-mail", props);
   else if (/(devis|quote|angebot)\.html$/.test(href)) window.plausible("Clic devis", props);
 });
+
+// Nettoyage : efface les anciens cookies Google Analytics et le choix du bandeau, devenus inutiles (déc. 2026)
+(function () {
+  try { localStorage.removeItem("mkn-consent"); } catch (e) {}
+  document.cookie.split(";").forEach(function (c) {
+    var name = c.split("=")[0].trim();
+    if (name.indexOf("_ga") === 0) {
+      document.cookie = name + "=; Max-Age=0; path=/; domain=.mknstudio.fr";
+      document.cookie = name + "=; Max-Age=0; path=/";
+    }
+  });
+})();
