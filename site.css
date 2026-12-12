@@ -7,7 +7,8 @@
 /* Hallmark · dismissed 77 and 78 on the legal pages · they are long documents, heads inline over continuous text */
 /* Hallmark · dismissed 49b on inline links inside paragraphs · a link in running text wraps with its sentence */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, one client project to show; it leads the grid at full size with the offer and the real price beside it, instead of padding with mock work */
-/* Hallmark · waive 22 · ink and greys at zero chroma, the studio mark included · every head on this page and the MKN Studio mark are printed in plain black, like a notice in a shop window */
+/* Hallmark · waive 22 · ink and greys at zero chroma · every head on this page is printed in plain black, like a notice in a shop window */
+/* Hallmark · brand · the MKN Studio mark keeps its own indigo, amethyst and coral sun, at the owner's request; they live only in the logo */
 /* Hallmark · reworded "Création de site internet dans le Bas-Rhin, en direct avec votre développeur" to "Création de site internet dans le Bas-Rhin" · 38i and 58 name the accented twelve-word head; "en direct" moves to the lead */
 /* Hallmark · reworded "Pourquoi un développeur indépendant plutôt qu'une agence ?" to "Un indépendant plutôt qu’une agence" · 58, section heads run six words or fewer */
 /* Hallmark · reworded "Comment se passe la création de votre site" to "Votre site en cinq étapes" · 58, section heads run six words or fewer */
@@ -24,6 +25,9 @@
   --tile-pad: var(--space-xl);
   --row-min: 220px;
   --logo-w: 44px;
+  --color-logo-indigo: #818CF8;
+  --color-logo-amethyst: #A78BFA;
+  --color-logo-sun: #F97316;
 }
 
 body { font-size: 1.0625rem; color: var(--color-ink-2); }
@@ -68,8 +72,9 @@ a { transition: text-decoration-color var(--dur-micro) var(--ease-out); }
 .nav .nav-cta:hover { background: var(--color-paper-2); border-color: var(--color-ink); }
 .logo { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-ink); text-decoration: none; }
 .logo-svg { width: var(--logo-w); height: auto; flex-shrink: 0; }
-.logo-svg .peak-1, .logo-svg .sun { fill: var(--color-ink); }
-.logo-svg .peak-2 { fill: var(--color-muted); }
+.logo-svg .peak-1 { fill: var(--color-logo-indigo); stroke: var(--color-logo-indigo); stroke-width: 8; stroke-linejoin: round; }
+.logo-svg .peak-2 { fill: var(--color-logo-amethyst); stroke: var(--color-logo-amethyst); stroke-width: 8; stroke-linejoin: round; fill-opacity: 0.92; stroke-opacity: 0.92; }
+.logo-svg .sun { fill: var(--color-logo-sun); }
 .logo-word { font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.03em; white-space: nowrap; }
 .header-end { display: flex; justify-content: flex-end; align-items: center; gap: var(--space-md); }
 .lang { display: flex; gap: var(--space-2xs); }
