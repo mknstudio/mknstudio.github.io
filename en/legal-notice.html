@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Legal notice — MKN Studio</title>
+  <title>Legal notice | MKN Studio</title>
   <meta name="robots" content="noindex">
   <meta name="author" content="Mohamed Mekhinini, MKN Studio">
   <meta name="application-name" content="MKN Studio">
   <meta name="apple-mobile-web-app-title" content="MKN Studio">
-  <meta name="theme-color" content="#0F0C1B">
+  <meta name="theme-color" content="#FCFCFA">
   <meta name="geo.region" content="FR-67">
   <meta name="geo.placename" content="Stotzheim, Bas-Rhin">
   <meta name="geo.position" content="48.378;7.493">
   <meta name="ICBM" content="48.378, 7.493">
   <meta property="og:site_name" content="MKN Studio">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Legal notice — MKN Studio">
+  <meta name="twitter:title" content="Legal notice | MKN Studio">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts.css">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="preload" href="/fonts/epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/epilogue-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts-epilogue.css">
+  <link rel="stylesheet" href="/site.css">
   <!-- Mesure d'audience sans cookie (Plausible, hébergé dans l'UE) -->
   <script async src="https://plausible.io/js/pa-KmLsf2ivcXdz_w7Z_ScGn.js"></script>
   <script>
@@ -33,22 +33,27 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#top">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="/en/" class="logo">
-        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path d="M4 94 L38 14 L72 94 Z" fill="#818CF8" stroke="#818CF8" stroke-width="8" stroke-linejoin="round"/><path d="M44 94 L78 30 L112 94 Z" fill="#A78BFA" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.92" stroke-width="8" stroke-linejoin="round"/><circle cx="96" cy="16" r="10" fill="#F97316"/></svg>
-        <span class="logo-word">MKN<span>studio</span></span>
+    <div class="container header-inner">
+      <span class="nav-spacer" aria-hidden="true"></span>
+      <a href="/en/" class="logo" aria-label="MKN Studio">
+        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+        <span class="logo-word">MKN Studio</span>
       </a>
-      <nav class="lang" aria-label="Language">
-        <a href="/mentions-legales.html" hreflang="fr" lang="fr">FR</a>
+      <div class="header-end">
+        <nav class="lang" aria-label="Language">
+          <a href="/mentions-legales.html" hreflang="fr" lang="fr">FR</a>
         <a href="/en/legal-notice.html" hreflang="en" lang="en" aria-current="true">EN</a>
         <a href="/de/impressum.html" hreflang="de" lang="de">DE</a>
-      </nav>
+        </nav>
+        
+      </div>
     </div>
   </header>
 
   <main class="legal">
-    <div class="wrap">
+    <div class="container">
       <h1>Legal notice</h1>
       <p><em>This is a courtesy translation. The <a href="/mentions-legales.html" hreflang="fr">French version</a> is the legally binding one.</em></p>
 
@@ -75,14 +80,15 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>© 2026 MKN Studio · Mohamed Mekhinini EI · SIREN 131 694 721</span>
-      <nav class="footer-nav">
+    <div class="container footer-inner">
+      <p class="signoff">Talk soon,<br><span class="signoff-name">Mohamed Mekhinini</span></p>
+      <nav class="footer-nav" aria-label="Site pages">
         <a href="https://www.facebook.com/mknstudio.fr" target="_blank" rel="noopener" aria-label="MKN Studio on Facebook">Facebook</a>
         <a href="https://www.instagram.com/mknstudio.fr/" target="_blank" rel="noopener" aria-label="MKN Studio on Instagram">Instagram</a>
         <a href="/en/">Home</a>
         <a href="/en/privacy.html">Privacy</a>
       </nav>
+      <p class="footer-legal">© 2026 MKN Studio, Mohamed Mekhinini EI, SIREN 131&nbsp;694&nbsp;721</p>
     </div>
   </footer>
 </body>
