@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MKN Studio – Websites nach Maß aus dem Elsass</title>
+  <title>MKN Studio | Websites nach Maß aus dem Elsass</title>
   <link rel="canonical" href="https://mknstudio.fr/de/">
   <link rel="alternate" hreflang="fr" href="https://mknstudio.fr/">
   <link rel="alternate" hreflang="en" href="https://mknstudio.fr/en/">
@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="x-default" href="https://mknstudio.fr/">
   <meta property="og:url" content="https://mknstudio.fr/de/">
   <meta name="description" content="MKN Studio aus Stotzheim (Elsass) erstellt professionelle Websites nach Maß für Handwerker, Geschäfte, Selbstständige und kleine Unternehmen und entwickelt Web- und Mobile-Apps.">
-  <meta property="og:title" content="MKN Studio – Websites nach Maß aus dem Elsass">
+  <meta property="og:title" content="MKN Studio | Websites nach Maß aus dem Elsass">
   <meta property="og:description" content="Professionelle, moderne und schnelle Websites für Handwerker, Geschäfte und kleine Unternehmen.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
@@ -25,14 +25,14 @@
   <meta name="author" content="Mohamed Mekhinini, MKN Studio">
   <meta name="application-name" content="MKN Studio">
   <meta name="apple-mobile-web-app-title" content="MKN Studio">
-  <meta name="theme-color" content="#0F0C1B">
+  <meta name="theme-color" content="#FCFCFA">
   <meta name="geo.region" content="FR-67">
   <meta name="geo.placename" content="Stotzheim, Bas-Rhin">
   <meta name="geo.position" content="48.378;7.493">
   <meta name="ICBM" content="48.378, 7.493">
   <meta property="og:site_name" content="MKN Studio">
   <meta property="og:image:alt" content="MKN Studio, Webdesign im Elsass">
-  <meta name="twitter:title" content="MKN Studio – Websites nach Maß aus dem Elsass">
+  <meta name="twitter:title" content="MKN Studio | Websites nach Maß aus dem Elsass">
   <meta name="twitter:description" content="Professionelle, moderne und schnelle Websites für Handwerker, Geschäfte und kleine Unternehmen.">
   <meta name="twitter:image" content="https://mknstudio.fr/couverture.jpg">
   <script type="application/ld+json">
@@ -43,10 +43,10 @@
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts.css">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="preload" href="/fonts/epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/epilogue-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts-epilogue.css">
+  <link rel="stylesheet" href="/site.css">
   <!-- Mesure d'audience sans cookie (Plausible, hébergé dans l'UE) -->
   <script async src="https://plausible.io/js/pa-KmLsf2ivcXdz_w7Z_ScGn.js"></script>
   <script>
@@ -55,160 +55,148 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#top">Zum Inhalt</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="#top" class="logo">
-        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path d="M4 94 L38 14 L72 94 Z" fill="#818CF8" stroke="#818CF8" stroke-width="8" stroke-linejoin="round"/><path d="M44 94 L78 30 L112 94 Z" fill="#A78BFA" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.92" stroke-width="8" stroke-linejoin="round"/><circle cx="96" cy="16" r="10" fill="#F97316"/></svg>
-        <span class="logo-word">MKN<span>studio</span></span>
-      </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menü öffnen">
-        <span></span><span></span>
-      </button>
-      <nav id="nav" class="nav">
+    <div class="container header-inner">
+      <nav id="nav" class="nav" aria-label="Hauptnavigation">
         <a href="#projekte">Websites</a>
         <a href="#apps">Apps</a>
         <a href="#ansatz">Ansatz</a>
         <a href="#kontakt">Kontakt</a>
         <a href="/de/angebot.html" class="nav-cta">Angebot</a>
       </nav>
-      <nav class="lang" aria-label="Sprache">
-        <a href="/" hreflang="fr" lang="fr">FR</a>
+      <a href="#top" class="logo" aria-label="MKN Studio">
+        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+        <span class="logo-word">MKN Studio</span>
+      </a>
+      <div class="header-end">
+        <nav class="lang" aria-label="Sprache">
+          <a href="/" hreflang="fr" lang="fr">FR</a>
         <a href="/en/" hreflang="en" lang="en">EN</a>
         <a href="/de/" hreflang="de" lang="de" aria-current="true">DE</a>
-      </nav>
+        </nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü öffnen">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero hero-site">
-      <div class="wrap">
-        <a class="promo" data-until="2027-02-15" href="/de/angebot.html">
-          <span class="promo-tag">Eröffnungsangebot</span>
-          <span class="promo-text"><strong>Ein einfacher Entwurf Ihrer Website, geschenkt.</strong> Sie sehen Ihre Startseite, bevor Sie sich festlegen: gratis und unverbindlich. Bis 15. Februar 2027.</span>
-          <span class="promo-go" aria-hidden="true">→</span>
-        </a>
-        <p class="eyebrow">Unabhängiges Studio · Stotzheim, Elsass</p>
-        <h1><em>Websites</em> nach Maß aus dem Elsass</h1>
-        <p class="lead">MKN Studio begleitet Handwerker, Geschäfte, Selbstständige und kleine Unternehmen bei ihrem Auftritt im Netz.</p>
-        <p class="lead hero-more">Wir gestalten professionelle, moderne und schnelle Websites, zugeschnitten auf Ihren Bedarf. Vom ersten Entwurf bis zum Livegang entsteht eine Website, die Ihren Betrieb ins rechte Licht rückt und Ihnen hilft, neue Kunden zu gewinnen.</p>
-        <p class="lead hero-more">Mit Sitz in Stotzheim im Elsass entwickelt MKN Studio außerdem Web- und Mobile-Apps nach Maß.</p>
-        <p class="hero-ask">Sie planen eine Website? Sprechen wir darüber!</p>
-        <div class="hero-actions">
-          <a href="/de/angebot.html" class="btn btn-primary">Angebot anfragen</a>
-          <a href="#kontakt" class="btn btn-ghost">Kontakt aufnehmen</a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <h1>Websites nach Maß aus dem Elsass</h1>
+        <div class="hero-side">
+          <p class="lead">Websites für Handwerker, Geschäfte und kleine Betriebe, aus einem Studio in Stotzheim.</p>
+          <div class="hero-actions">
+            <a href="/de/angebot.html" class="btn btn-primary">Angebot anfragen</a>
+            <a href="#kontakt" class="btn btn-quiet">Kontakt aufnehmen</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="projekte" class="work">
-      <div class="wrap">
-        <h2 class="section-title">Websites nach Maß</h2>
-        <p class="lead work-lead">Neben meinen eigenen Produkten gestalte ich Websites und Tools für Betriebe und Selbstständige aus der Region, auf beiden Seiten des Rheins, und betreue sie danach, damit sie aktuell bleiben.</p>
-        <div class="services">
-          <div class="service"><h3>Gestaltung</h3><p>Website oder individuelles Tool, gemeinsam mit Ihnen entwickelt: Texte, Design, mobile Version, bei Bedarf mehrsprachig. Sie geben jeden Schritt frei.</p></div>
-          <div class="service"><h3>Veröffentlichung</h3><p>Domain, Hosting, geschäftliche E-Mail-Adresse, SEO-Grundlagen, Google-Eintrag und Impressum. Am Ende steht eine Website, die einfach funktioniert.</p></div>
-          <div class="service"><h3>Wartung</h3><p>Inhaltliche Aktualisierungen, Korrekturen, Sicherheit, Backups und kleine Erweiterungen. Ein fester Ansprechpartner, direkt erreichbar.</p></div>
-        </div>
-        <p class="services-cta"><a href="/de/angebot.html" class="btn btn-primary">Angebot anfragen</a></p>
-        <p class="work-sub">Referenz</p>
-        <a class="work-card" href="https://winnystudio.de" target="_blank" rel="noopener">
-          <span class="work-logo"><picture><source srcset="/assets/clients/winny-studio.webp" type="image/webp"><img src="/assets/clients/winny-studio.png" alt="Logo von Winny Studio" width="35" height="58"></picture></span>
-          <span class="work-body">
-            <span class="work-title">Winny Studio</span>
-            <span class="work-meta">Nagelstudio · Kandel</span>
-            <span class="work-text">Zweisprachige Website auf Deutsch und Englisch: Leistungen und Preise ohne Programmierkenntnisse änderbar, Galerie, freie Termine live angezeigt und Terminanfragen mit Bestätigung über WhatsApp. Dazu ein interner Kalender für das Team, auf Deutsch und Vietnamesisch, der die auf der Website angezeigte Verfügbarkeit steuert.</span>
-            <span class="work-link">winnystudio.de ↗</span>
-          </span>
-          <span class="work-shot"><img src="/assets/clients/winny-studio-site.jpg" alt="Startseite der Website von Winny Studio" width="960" height="600" loading="lazy"></span>
-        </a>
-      </div>
-    </section>
-
-    <section id="apps" class="apps">
-      <div class="wrap">
-        <h2 class="section-title">Apps und Software</h2>
-
-        <article class="app-card app-vitanimo">
-          <div class="app-head">
-            <img class="app-icon" src="/assets/apps/vitanimo.png" alt="Vitanimo-Symbol" width="52" height="52">
-            <span class="status status-live">Verfügbar</span>
-          </div>
-          <p class="kind">Mobile App · Android</p>
-          <h3>Vitanimo</h3>
-          <p>Der digitale Gesundheitspass für Ihre Katze oder Ihren Hund: Impfungen, Behandlungen mit Erinnerungen, Gewicht, Dokumente, Symptome und Ausgaben. Funktioniert offline, lässt sich mit dem ganzen Haushalt teilen und als PDF für die Tierarztpraxis exportieren. Kostenlos.</p>
-          <div class="app-links">
-            <a href="https://play.google.com/store/apps/details?id=app.vitanimo" class="store-link" target="_blank" rel="noopener">Google Play</a>
-            <a href="https://www.vitanimo.app" class="site-link" target="_blank" rel="noopener">vitanimo.app</a>
-            <span class="soon">App Store bald</span>
+    <section id="projekte" class="bento-section" aria-label="Referenz und Leistungen">
+      <div class="container bento">
+        <article class="tile tile-work">
+          <figure class="shot" data-slot="winny" data-kind="product" data-alt="Winny Studio, high-resolution capture">
+            <img src="/assets/clients/winny-studio-site.jpg" alt="Startseite der Website von Winny Studio" width="960" height="600" fetchpriority="high">
+          </figure>
+          <div class="work-body">
+            <div class="work-head">
+              <picture><source srcset="/assets/clients/winny-studio.webp" type="image/webp"><img class="work-logo" src="/assets/clients/winny-studio.png" alt="Logo von Winny Studio" width="35" height="58" loading="lazy"></picture>
+              <div>
+                <h2 class="tile-title">Winny Studio</h2>
+                <p class="meta">Nagelstudio in Kandel</p>
+              </div>
+            </div>
+            <p>Zweisprachige Website auf Deutsch und Englisch: Preise ohne Code änderbar, freie Termine live, Bestätigung über WhatsApp.</p>
+            <a class="text-link" href="https://winnystudio.de" target="_blank" rel="noopener">winnystudio.de ansehen</a>
           </div>
         </article>
 
-        <article class="app-card app-mitoya">
-          <div class="app-head">
-            <img class="app-icon" src="/assets/apps/mitoya.svg" alt="Mitoya-Symbol" width="52" height="52">
-            <span class="status status-live">Verfügbar</span>
-          </div>
-          <p class="kind">Web-Software · Frankreich</p>
-          <h3>Mitoya</h3>
-          <p>Verwaltungssoftware für kleine Eigentümergemeinschaften in Frankreich (copropriétés), die ohne professionellen Verwalter auskommen: Nebenkosten, Beschlüsse, Dokumente und Austausch zwischen den Eigentümern an einem Ort. Nichts zu installieren, alles läuft im Browser. Auf Französisch verfügbar.</p>
-          <div class="app-links">
-            <a href="https://mitoya.fr" class="store-link" target="_blank" rel="noopener">mitoya.fr</a>
-            <a href="https://mitoya.fr/" class="site-link" hreflang="fr">Mehr über Mitoya (FR)</a>
-            <span class="soon">Mobile App später</span>
-          </div>
+        <article class="tile tile-promo promo" data-until="2027-02-15">
+          <h2 class="tile-title">Ein einfacher Entwurf Ihrer Website, geschenkt.</h2>
+          <p>Sie sehen Ihre Startseite, bevor Sie sich festlegen, gratis und unverbindlich.</p>
+          <p class="promo-foot"><span class="tag tag--in">Offen</span> bis 15.&nbsp;Februar 2027</p>
+          <a class="text-link" href="/de/angebot.html">Entwurf anfragen</a>
         </article>
 
-        <article class="app-card app-borne">
-          <div class="app-head">
-            <span class="app-icon" aria-hidden="true">B</span>
-            <span class="status status-dev">In Planung</span>
-          </div>
-          <p class="kind">Projekt</p>
-          <h3>Borne</h3>
-          <p>Für Grenzgänger: Homeoffice-Tage und Tage außerhalb der Grenzzone zählen und steuerliche und sozialversicherungsrechtliche Schwellen kommen sehen, bevor man sie überschreitet. Deutschland und Schweiz. Lastenheft in Arbeit.</p>
+        <article class="tile tile-price">
+          <h3>Gestaltung</h3>
+          <p>Texte, Design, mobile Version, bei Bedarf mehrsprachig. Sie geben jeden Schritt frei.</p>
+        </article>
+
+        <article class="tile tile-service tile-half">
+          <h3>Veröffentlichung</h3>
+          <p>Domain, Hosting, geschäftliche E-Mail, SEO-Grundlagen, Google-Eintrag und Impressum.</p>
+        </article>
+        <article class="tile tile-service tile-half">
+          <h3>Wartung</h3>
+          <p>Aktualisierungen, Korrekturen, Sicherheit, Backups. Ein Ansprechpartner, direkt erreichbar.</p>
         </article>
       </div>
     </section>
 
-    <section id="ansatz" class="approach">
-      <div class="wrap approach-grid">
-        <h2 class="section-title">Der Ansatz</h2>
-        <div class="principles">
-          <div>
-            <h3>Ein Problem, eine App</h3>
-            <p>Jede App entsteht aus einem echten Bedarf, oft aus eigener Erfahrung. Sie macht eine Sache, und die richtig.</p>
-          </div>
-          <div>
-            <h3>Ihre Daten bleiben Ihre</h3>
-            <p>Minimale Datenerhebung, kein Weiterverkauf, DSGVO-konform. Datenschutzerklärungen, die man ohne Jurastudium versteht.</p>
-          </div>
-          <div>
-            <h3>In Frankreich entwickelt und gepflegt</h3>
-            <p>Ein unabhängiges Studio im Elsass, direkt erreichbar, ohne Endlosschleife beim Kundenservice.</p>
-          </div>
-        </div>
+    <section id="apps" class="apps-section">
+      <div class="container">
+        <h2>Apps und Software</h2>
+        <ul class="app-rows">
+          <li>
+            <div class="app-name"><img src="/assets/apps/vitanimo.png" alt="Vitanimo-Symbol" width="48" height="48" loading="lazy"><div><h3>Vitanimo</h3><p class="meta">Mobile App für Android</p></div></div>
+            <p class="app-text">Der Gesundheitspass für Katze oder Hund: Impfungen, Behandlungen mit Erinnerungen, Gewicht, Dokumente. Kostenlos.</p>
+            <div class="app-meta"><span class="tag tag--in">Verfügbar</span><span class="app-links"><a href="https://play.google.com/store/apps/details?id=app.vitanimo" target="_blank" rel="noopener">Google Play</a><a href="https://www.vitanimo.app" target="_blank" rel="noopener">vitanimo.app</a></span><span class="meta">App Store bald</span></div>
+          </li>
+          <li>
+            <div class="app-name"><img src="/assets/apps/mitoya.svg" alt="Mitoya-Symbol" width="48" height="48" loading="lazy"><div><h3>Mitoya</h3><p class="meta">Web-Software, Frankreich</p></div></div>
+            <p class="app-text">Für kleine Eigentümergemeinschaften in Frankreich ohne Verwalter: Nebenkosten, Beschlüsse, Dokumente. Auf Französisch.</p>
+            <div class="app-meta"><span class="tag tag--in">Verfügbar</span><span class="app-links"><a href="https://mitoya.fr" target="_blank" rel="noopener">mitoya.fr</a><a href="https://mitoya.fr/" hreflang="fr">Mehr über Mitoya (FR)</a></span><span class="meta">Mobile App später</span></div>
+          </li>
+          <li>
+            <div class="app-name"><span class="app-blank" aria-hidden="true"></span><div><h3>Borne</h3><p class="meta">Projekt</p></div></div>
+            <p class="app-text">Für Grenzgänger: Homeoffice-Tage zählen und steuerliche Schwellen sehen, bevor man sie überschreitet.</p>
+            <div class="app-meta"><span class="tag tag--out">In Planung</span><span class="meta">Deutschland und Schweiz</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="ansatz" class="why">
+      <div class="container why-grid">
+        <h2>Der Ansatz</h2>
+        <dl class="ruled rows">
+          <div><dt>Ein Problem, eine App</dt><dd>Jede App entsteht aus einem echten Bedarf, oft aus eigener Erfahrung.</dd></div>
+          <div><dt>Ihre Daten bleiben Ihre</dt><dd>Minimale Datenerhebung, kein Weiterverkauf, DSGVO-konform, verständlich erklärt.</dd></div>
+          <div><dt>In Frankreich entwickelt und gepflegt</dt><dd>Ein unabhängiges Studio im Elsass, direkt erreichbar, ohne Endlosschleife.</dd></div>
+        </dl>
       </div>
     </section>
 
     <section id="kontakt" class="contact">
-      <div class="wrap">
-        <h2 class="section-title">Kontakt</h2>
-        <p class="lead">Ein Website-Projekt, eine Wartung zu übernehmen, eine Frage zu einer App oder ein Fehler? Schreiben Sie mir, ich antworte innerhalb von 48 Stunden. Gern auf Deutsch, Englisch oder Französisch.</p>
-        <a class="contact-mail" href="mailto:contact@mknstudio.fr">contact@mknstudio.fr</a>
-        <p class="services-cta" style="margin:32px 0 0"><a href="/de/angebot.html" class="btn btn-ghost">Angebot anfragen</a></p>
+      <div class="container contact-grid">
+        <div class="contact-head">
+          <h2>Schreiben Sie mir</h2>
+          <p class="lead">Eine Website, eine Wartung, eine Frage zu einer App? Ich antworte innerhalb von 48 Stunden, auf Deutsch, Englisch oder Französisch.</p>
+          <a href="/de/angebot.html" class="btn btn-on-ink">Angebot anfragen</a>
+        </div>
+        <div class="contact-lines">
+          <a class="contact-big" href="mailto:contact@mknstudio.fr">contact@mknstudio.fr</a>
+          <p class="contact-place">MKN Studio, Stotzheim (67140), Alsace</p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>© <span id="year">2026</span> MKN Studio · Mohamed Mekhinini EI · SIREN 131 694 721</span>
-      <nav class="footer-nav">
+    <div class="container footer-inner">
+      <p class="signoff">Bis bald,<br><span class="signoff-name">Mohamed Mekhinini</span></p>
+      <nav class="footer-nav" aria-label="Seiten">
         <a href="https://www.facebook.com/mknstudio.fr" target="_blank" rel="noopener" aria-label="MKN Studio auf Facebook">Facebook</a>
         <a href="https://www.instagram.com/mknstudio.fr/" target="_blank" rel="noopener" aria-label="MKN Studio auf Instagram">Instagram</a>
         <a href="/de/impressum.html">Impressum</a>
         <a href="/de/datenschutz.html">Datenschutz</a>
       </nav>
+      <p class="legal">© <span id="year">2026</span> MKN Studio, Mohamed Mekhinini EI, SIREN 131&nbsp;694&nbsp;721</p>
     </div>
   </footer>
 
