@@ -120,6 +120,7 @@ h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); font-variation-settings:
 .price-tag .amount { font: 600 clamp(2.25rem, 1.8rem + 1.6vw, 3rem)/1 var(--serif); font-variation-settings: "opsz" 144; color: var(--orange); letter-spacing: -0.02em; font-variant-numeric: lining-nums; }
 .price-tag .note { font-size: 0.875rem; color: var(--muted); }
 .hero-photo { margin: 0; position: relative; }
+.hero-photo picture, .activity picture { display: block; }
 .hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); background: var(--cream-2); }
 .photo-credit { margin-top: 10px; font-size: 0.8125rem; color: var(--muted); }
 
@@ -132,11 +133,12 @@ h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); font-variation-settings:
 .band-item p { color: var(--muted); font-size: 1rem; }
 
 /* Activités */
-.activities { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; list-style: none; }
+.activities { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; list-style: none; }
 .activity { display: grid; gap: 14px; align-content: start; }
 .activity img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); background: var(--cream-2); }
 .activity p { color: var(--muted); font-size: 1rem; }
-.activities-foot { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.activities-foot { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px 28px; color: var(--muted); }
+.activities-foot span { flex-basis: 100%; }
 
 /* Réalisation */
 .work { background: var(--cream-2); }
@@ -231,7 +233,6 @@ h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); font-variation-settings:
 .mobile-cta { display: none; }
 
 @media (max-width: 1080px) {
-  .activities { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .apps { grid-template-columns: minmax(0, 1fr); }
 }
@@ -249,7 +250,9 @@ h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); font-variation-settings:
   .nav .nav-cta-mobile { display: inline-flex; margin-top: 16px; border-bottom: 0; color: var(--indigo); padding-block: 14px; }
   .header-cta { display: none; }
   .hero-grid, .work-grid, .towns-grid, .faq-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero-photo img { aspect-ratio: 4 / 3; }
+  .hero-photo img { aspect-ratio: 3 / 2; }
+  .activities { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .activity img { aspect-ratio: 3 / 2; }
   .band-grid { grid-template-columns: minmax(0, 1fr); }
   .band-item + .band-item { border-left: 0; border-top: 1px solid var(--line); }
   .prices { grid-template-columns: minmax(0, 1fr); }
@@ -263,8 +266,6 @@ h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); font-variation-settings:
   .lang { display: none; }
   .logo-svg { width: 36px; }
   .header-tel { font-size: 0.9375rem; }
-  .activities { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .activity img { aspect-ratio: 3 / 2; }
   .steps, .towns-cols, .footer-nav { grid-template-columns: minmax(0, 1fr); }
   .hero-cta .btn { width: 100%; }
   .offer .btn { width: 100%; }
