@@ -18,6 +18,11 @@ document.querySelectorAll('.promo[data-until]').forEach(function (el) {
   if (new Date() > new Date(el.dataset.until + 'T23:59:59')) el.remove();
 });
 
+// Après la fin de l'offre « maquette offerte », les boutons reprennent un libellé neutre
+document.querySelectorAll('[data-offer-end]').forEach(function (el) {
+  if (new Date() > new Date(el.dataset.offerEnd + 'T23:59:59') && el.dataset.afterText) el.textContent = el.dataset.afterText;
+});
+
 // Suivi des contacts (Plausible, sans cookie) : appels, e-mails, clics vers le devis.
 document.addEventListener("click", function (e) {
   var a = e.target.closest && e.target.closest("a[href]");

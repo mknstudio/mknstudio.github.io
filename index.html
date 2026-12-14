@@ -26,7 +26,7 @@
   <meta name="author" content="MKN Studio">
   <meta name="application-name" content="MKN Studio">
   <meta name="apple-mobile-web-app-title" content="MKN Studio">
-  <meta name="theme-color" content="#FCF9F4">
+  <meta name="theme-color" content="#FAF5EC">
   <meta name="geo.region" content="FR-67">
   <meta name="geo.placename" content="Stotzheim, Bas-Rhin">
   <meta name="geo.position" content="48.378;7.493">
@@ -68,11 +68,9 @@
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/epilogue-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts-epilogue.css">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="preload" href="/fonts/fraunces-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site-v2.css">
   <!-- Mesure d'audience sans cookie (Plausible, hébergé dans l'UE) -->
   <script async src="https://plausible.io/js/pa-KmLsf2ivcXdz_w7Z_ScGn.js"></script>
   <script>
@@ -84,26 +82,27 @@
   <a class="skip" href="#top">Aller au contenu</a>
   <header class="site-header">
     <div class="container header-inner">
+      <a href="/" class="logo" aria-label="MKN Studio, accueil">
+        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+        <span class="logo-word">MKN<span>studio</span></span>
+      </a>
       <nav id="nav" class="nav" aria-label="Navigation principale">
         <a href="/creation-site-vitrine/">Création de sites</a>
         <a href="/#realisations">Réalisations</a>
         <a href="/tarifs/">Tarifs</a>
         <a href="/#contact">Contact</a>
-        <a href="/devis.html" class="nav-cta">Devis</a>
+        <p class="nav-lang"><a href="/" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></p>
+        <a href="/devis.html" class="btn btn-orange nav-cta-mobile" data-offer-end="2027-02-15" data-after-text="Demander un devis gratuit">Demander ma maquette offerte</a>
       </nav>
-      <a href="/" class="logo" aria-label="MKN Studio, accueil">
-        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
-        <span class="logo-word wordmark">MKN<span class="wordmark-studio">studio</span></span>
-      </a>
       <div class="header-end">
+        <a class="header-tel" href="tel:+33663972236" aria-label="Appeler le 06 63 97 22 36"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="tel-text">06 63 97 22 36</span></a>
+        <a href="/devis.html" class="btn btn-orange btn-sm header-cta" data-offer-end="2027-02-15" data-after-text="Demander un devis">Demander ma maquette offerte</a>
         <nav class="lang" aria-label="Langue">
           <a href="/" hreflang="fr" lang="fr" aria-current="true">FR</a>
           <a href="/en/" hreflang="en" lang="en">EN</a>
           <a href="/de/" hreflang="de" lang="de">DE</a>
         </nav>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
-          <span></span><span></span>
-        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
       </div>
     </div>
   </header>
@@ -111,98 +110,114 @@
   <main id="top">
     <section class="hero">
       <div class="container hero-grid">
-        <h1>Création de site internet dans le Bas-Rhin</h1>
-        <div class="hero-side">
-          <p class="lead">Sites vitrines pour artisans et TPE d’Alsace, en direct avec le développeur.</p>
-          <div class="hero-actions">
-            <a href="/devis.html" class="btn btn-primary">Demander un devis gratuit</a>
-            <a href="tel:+33663972236" class="btn btn-quiet">Appeler le 06 63 97 22 36</a>
+        <div class="hero-text">
+          <p class="eyebrow">Création de site internet dans le Bas-Rhin</p>
+          <h1>Un site qui ramène des clients, pas des soucis</h1>
+          <p class="lead">Pour les artisans, commerçants et indépendants du Pays de Barr et du Centre Alsace&nbsp;: un site clair, rapide et facile à trouver, en direct avec le développeur qui le code.</p>
+          <div class="hero-cta">
+            <a href="/devis.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Demander un devis gratuit">Demander ma maquette offerte</a>
+            <p class="price-tag"><span class="from">Site d’une page</span><span class="amount">dès 390&nbsp;€</span><span class="note">tarif de lancement</span></p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="services" class="bento-section" aria-label="Réalisations et prestations">
-      <div class="container bento">
-        <article id="realisations" class="tile tile-work">
-          <figure class="shot" data-slot="winny" data-kind="product" data-alt="Page d’accueil du site Winny Studio en capture haute définition">
-            <img src="/assets/clients/winny-studio-site.jpg" alt="Page d’accueil du site Winny Studio, salon de manucure à Kandel" width="960" height="600" fetchpriority="high">
-          </figure>
-          <div class="work-body">
-            <div class="work-head">
-              <picture><source srcset="/assets/clients/winny-studio.webp" type="image/webp"><img class="work-logo" src="/assets/clients/winny-studio.png" alt="Logo Winny Studio" width="35" height="58" loading="lazy"></picture>
-              <div>
-                <h2 class="tile-title">Winny Studio</h2>
-                <p class="meta">Salon de manucure à Kandel, Allemagne</p>
-              </div>
-            </div>
-            <p>Site bilingue allemand et anglais&nbsp;: tarifs modifiables sans toucher au code, créneaux libres en direct, rendez-vous confirmé sur WhatsApp.</p>
-            <a class="text-link" href="https://winnystudio.de/" target="_blank" rel="noopener">Voir winnystudio.de</a>
-          </div>
-        </article>
-
-        <article class="tile tile-promo promo" data-until="2027-02-15">
-          <h2 class="tile-title">La maquette de votre page d’accueil, offerte.</h2>
-          <p>Vous voyez votre futur site avant de vous engager, sans obligation.</p>
-          <p class="promo-foot"><span class="tag tag--in">Ouverte</span> jusqu’au 15&nbsp;février 2027</p>
-          <a class="text-link" href="/devis.html">Demander ma maquette</a>
-        </article>
-
-        <article class="tile tile-price">
-          <p class="figure">390&nbsp;€</p>
-          <p>Le site d’une page, au tarif de lancement. De 3 à 5 pages&nbsp;: 690&nbsp;€.</p>
-          <a class="text-link" href="/tarifs/">Voir tous les tarifs</a>
-        </article>
-
-        <article class="tile tile-service">
-          <h3><a href="/creation-site-vitrine/">Création de site vitrine</a></h3>
-          <p>Votre métier, vos tarifs, vos coordonnées. Pensé d’abord pour le téléphone.</p>
-          <a class="text-link" href="/site-internet-artisan/">Sites pour artisans, par métier</a>
-        </article>
-
-        <article class="tile tile-service">
-          <h3><a href="/refonte-site-internet/">Refonte de site existant</a></h3>
-          <p>Je garde ce qui fonctionne et refais le reste, sans perdre votre référencement.</p>
-        </article>
-
-        <article class="tile tile-service">
-          <h3>Développement sur mesure</h3>
-          <p>Prise de rendez-vous, créneaux en direct, espace client, outil interne.</p>
-        </article>
-
-        <article class="tile tile-service">
-          <h3>Visibilité locale et maintenance</h3>
-          <p>Fiche Google, mises à jour, sauvegardes. Joignable après la mise en ligne.</p>
-        </article>
-
-        <article id="applis" class="tile tile-apps">
-          <h2 class="tile-title">Mes propres logiciels</h2>
-          <ul class="apps">
-            <li><img src="/assets/apps/vitanimo.png" alt="" width="40" height="40" loading="lazy"><span><a href="/vitanimo/">Vitanimo</a>, le carnet de santé des chats et chiens (Android)</span></li>
-            <li><img src="/assets/apps/mitoya.svg" alt="" width="40" height="40" loading="lazy"><span><a href="https://mitoya.fr/" target="_blank" rel="noopener">Mitoya</a>, le logiciel des copropriétés en syndic bénévole</span></li>
-            <li><span class="app-blank" aria-hidden="true"></span><span>Borne, pour les travailleurs frontaliers <span class="tag tag--out">En conception</span></span></li>
+          <ul class="badges" aria-label="En bref">
+            <li class="badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Sans WordPress</li>
+            <li class="badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>Réponse sous 48&nbsp;h</li>
+            <li class="badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 14s5-4.3 5-8A5 5 0 0 0 3 6c0 3.7 5 8 5 8z"/><circle cx="8" cy="6" r="1.8"/></svg>Stotzheim</li>
           </ul>
-        </article>
+        </div>
+        <figure class="hero-photo">
+          <img src="/assets/photos/_provisoire-hero.webp" alt="Photo provisoire : menuisier dans son atelier" width="960" height="1200" fetchpriority="high">
+        </figure>
       </div>
     </section>
 
-    <section id="pourquoi" class="why">
-      <div class="container why-grid">
-        <h2>Un indépendant plutôt qu’une agence</h2>
-        <dl class="ruled rows">
-          <div><dt>Un seul interlocuteur</dt><dd>Celui qui vous écoute est celui qui code. Réponse sous 48&nbsp;h.</dd></div>
-          <div><dt>Du sur mesure, pas un thème</dt><dd>Écrit pour votre activité, rapide, sans extension à mettre à jour.</dd></div>
-          <div><dt>Un budget de petite entreprise</dt><dd>Pas de frais d’agence. Un devis détaillé et une maquette avant de signer.</dd></div>
-          <div><dt>Proche de chez vous</dt><dd>Installé à <a href="/creation-site-internet-stotzheim/">Stotzheim</a>&nbsp;: <a href="/creation-site-internet-barr/">Barr</a>, <a href="/creation-site-internet-benfeld/">Benfeld</a>, <a href="/creation-site-internet-obernai/">Obernai</a>, <a href="/creation-site-internet-selestat/">Sélestat</a>, <a href="/creation-site-internet-molsheim/">Molsheim</a>, <a href="/creation-site-internet-strasbourg/">Strasbourg</a>, <a href="/creation-site-internet-bas-rhin/">tout le Bas-Rhin</a>. Ou à distance.</dd></div>
-          <div><dt>Trois langues</dt><dd>Votre site en français, en allemand et en anglais.</dd></div>
-          <div><dt>Vos données restent les vôtres</dt><dd>Collecte minimale, RGPD, une confidentialité lisible par un humain.</dd></div>
-        </dl>
+    <section class="band" aria-label="Pourquoi un indépendant">
+      <div class="container band-grid">
+        <div class="band-item"><h3>Un seul interlocuteur</h3><p>Celui qui vous écoute est celui qui code. Pas de commercial, pas de sous-traitance.</p></div>
+        <div class="band-item"><h3>Du sur mesure, pas un thème</h3><p>Écrit pour votre activité, rapide, sans extension à mettre à jour.</p></div>
+        <div class="band-item"><h3>Un budget de petite entreprise</h3><p>Pas de frais d’agence. Un devis détaillé et une maquette avant de signer.</p></div>
       </div>
     </section>
 
-    <section id="methode" class="method">
+    <section id="services" class="section" aria-labelledby="activites-title">
       <div class="container">
-        <h2>Votre site en cinq étapes</h2>
+        <div class="section-head">
+          <p class="eyebrow">Pour qui</p>
+          <h2 id="activites-title">Des sites pour ceux qui travaillent de leurs mains</h2>
+          <p>Votre métier, vos tarifs, vos coordonnées, pensés d’abord pour le téléphone de vos clients.</p>
+        </div>
+        <ul class="activities">
+          <li class="activity"><img src="/assets/photos/_provisoire-artisan.webp" alt="Photo provisoire : artisan du bâtiment" width="800" height="1000" loading="lazy"><h3>Artisans du bâtiment</h3><p>Réalisations en photos, zone d’intervention et une demande de devis qui pose les bonnes questions.</p></li>
+          <li class="activity"><img src="/assets/photos/_provisoire-commerce.webp" alt="Photo provisoire : boulangerie ou épicerie" width="800" height="1000" loading="lazy"><h3>Commerces et producteurs</h3><p>Produits, horaires, nouveautés et commande à retirer, lisibles en deux secondes.</p></li>
+          <li class="activity"><img src="/assets/photos/_provisoire-resto.webp" alt="Photo provisoire : winstub ou gîte" width="800" height="1000" loading="lazy"><h3>Restaurants, gîtes et domaines</h3><p>Carte, chambres ou cuvées, en français, en allemand et en anglais quand vos clients viennent d’ailleurs.</p></li>
+          <li class="activity"><img src="/assets/photos/_provisoire-beaute.webp" alt="Photo provisoire : salon de beauté" width="800" height="1000" loading="lazy"><h3>Beauté et services</h3><p>Prestations, tarifs et créneaux libres affichés en direct, avec prise de rendez-vous.</p></li>
+        </ul>
+        <p class="activities-foot"><a class="link" href="/creation-site-vitrine/">Création de site vitrine</a><a class="link" href="/refonte-site-internet/">Refonte de site existant</a><a class="link" href="/site-internet-artisan/">Sites pour artisans, par métier</a></p>
+        <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section work" aria-labelledby="work-title">
+      <div class="container work-grid">
+        <div class="work-text">
+          <p class="eyebrow">Réalisation</p>
+          <div class="work-client">
+            <picture><source srcset="/assets/clients/winny-studio.webp" type="image/webp"><img src="/assets/clients/winny-studio.png" alt="Logo Winny Studio" width="35" height="58" loading="lazy"></picture>
+            <div><h2 id="work-title">Winny Studio</h2><p class="meta">Salon de manucure à Kandel, Allemagne</p></div>
+          </div>
+          <ul class="work-points">
+            <li>Site bilingue allemand et anglais</li>
+            <li>Tarifs modifiables sans toucher au code</li>
+            <li>Créneaux libres affichés en direct</li>
+            <li>Rendez-vous confirmé sur WhatsApp</li>
+          </ul>
+          <a class="link" href="https://winnystudio.de/" target="_blank" rel="noopener">Voir winnystudio.de</a>
+        </div>
+        <figure class="browser">
+          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>winnystudio.de</span></div>
+          <img src="/assets/clients/winny-studio-site.webp" alt="Page d’accueil du site Winny Studio : titre « Ihre Nägel, unsere Signatur », logo doré et bouton de prise de rendez-vous" width="960" height="600" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="tarifs" class="section" aria-labelledby="tarifs-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Tarifs</p>
+          <h2 id="tarifs-title">Des prix clairs, affichés avant le devis</h2>
+          <p>Tarif de lancement réservé aux 5 premiers clients. Le nom de domaine reste à votre nom.</p>
+        </div>
+        <div class="prices">
+          <article class="price">
+            <h3>Essentiel</h3>
+            <p class="amount">390&nbsp;€<small>tarif de lancement</small></p>
+            <p class="after">puis 590&nbsp;€</p>
+            <ul><li>Une page longue qui présente votre activité</li><li>Bouton d’appel et formulaire de contact</li><li>Fiche Google et référencement de base</li></ul>
+          </article>
+          <article class="price price-main">
+            <h3>Vitrine</h3>
+            <p class="amount">690&nbsp;€<small>tarif de lancement</small></p>
+            <p class="after">puis 990&nbsp;€</p>
+            <ul><li>3 à 5 pages&nbsp;: accueil, prestations, réalisations, contact</li><li>Galerie photo et tarifs</li><li>Tout ce que contient l’Essentiel</li></ul>
+          </article>
+          <article class="price">
+            <h3>Sur mesure</h3>
+            <p class="amount">dès 1&nbsp;290&nbsp;€<small>tarif de lancement</small></p>
+            <p class="after">puis dès 1&nbsp;690&nbsp;€</p>
+            <ul><li>Prise de rendez-vous ou créneaux en direct</li><li>Site en français, allemand et anglais</li><li>Fonction développée pour votre métier</li></ul>
+          </article>
+        </div>
+        <div class="offer promo" data-until="2027-02-15">
+          <p><strong>La maquette de votre page d’accueil, offerte</strong> jusqu’au 15&nbsp;février 2027 pour les 5 premiers clients&nbsp;: vous voyez votre futur site avant de vous engager, sans obligation.</p>
+          <a href="/devis.html" class="btn btn-orange">Demander ma maquette offerte</a>
+        </div>
+        <p class="price-legal">Tarifs en euros, TVA non applicable (article 293&nbsp;B du CGI). <a class="link" href="/tarifs/">Voir tous les tarifs et la maintenance</a></p>
+        <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
+      </div>
+    </section>
+
+    <section id="methode" class="section" aria-labelledby="methode-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head"><h2 id="methode-title">Votre site en cinq étapes</h2></div>
         <ol class="steps">
           <li><strong>Vous décrivez votre projet</strong><span>En quelques lignes ou par téléphone.</span></li>
           <li><strong>Je vous montre une maquette</strong><span>De votre page d’accueil, avant tout engagement.</span></li>
@@ -213,11 +228,57 @@
       </div>
     </section>
 
-    <section id="faq" class="faq-section">
-      <div class="container split-rows">
-        <h2>Ce qu’on me demande souvent</h2>
-        <div class="faq ruled">
-          <details><summary>Combien coûte un site internet&nbsp;?</summary><p>Au tarif de lancement, un site d’une page commence à 390&nbsp;€ et un site vitrine de 3 à 5 pages à 690&nbsp;€, réservé aux 5 premiers clients. Le prix exact dépend des pages et des fonctions (prise de rendez-vous, plusieurs langues). <a href="/tarifs/">Voir tous les tarifs</a>. Le devis est gratuit et je réponds sous 48&nbsp;h.</p></details>
+    <section id="communes" class="section towns" aria-labelledby="communes-title" style="background:var(--cream-2)">
+      <div class="container towns-grid">
+        <div class="section-head" style="margin-bottom:0">
+          <p class="eyebrow">Proche de chez vous</p>
+          <h2 id="communes-title">Installé à Stotzheim, entre Obernai et Sélestat</h2>
+          <p>On se voit sur place quand c’est utile, ou tout se fait à distance. Trois langues&nbsp;: votre site en français, en allemand et en anglais.</p>
+        </div>
+        <div class="towns-cols">
+          <div>
+            <h3>Autour de Stotzheim</h3>
+            <ul>
+              <li><a href="/creation-site-internet-stotzheim/">Stotzheim</a></li>
+              <li><a href="/creation-site-internet-barr/">Barr</a></li>
+              <li><a href="/creation-site-internet-epfig/">Epfig</a></li>
+              <li><a href="/creation-site-internet-benfeld/">Benfeld</a></li>
+              <li><a href="/creation-site-internet-obernai/">Obernai</a></li>
+              <li><a href="/creation-site-internet-selestat/">Sélestat</a></li>
+              <li><a href="/creation-site-internet-erstein/">Erstein</a></li>
+              <li><a href="/creation-site-internet-molsheim/">Molsheim</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Plus loin, sur place ou à distance</h3>
+            <ul>
+              <li><a href="/creation-site-internet-strasbourg/">Strasbourg</a></li>
+              <li><a href="/creation-site-internet-colmar/">Colmar</a></li>
+              <li><a href="/creation-site-internet-mulhouse/">Mulhouse</a></li>
+              <li><a href="/creation-site-internet-bas-rhin/">Tout le Bas-Rhin</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="applis" class="section" aria-labelledby="applis-title">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Fait maison</p><h2 id="applis-title">Mes propres logiciels</h2></div>
+        <ul class="apps">
+          <li><img src="/assets/apps/vitanimo.png" alt="" width="40" height="40" loading="lazy"><p><a class="link" href="/vitanimo/">Vitanimo</a>, le carnet de santé des chats et chiens (Android)</p></li>
+          <li><img src="/assets/apps/mitoya.svg" alt="" width="40" height="40" loading="lazy"><p><a class="link" href="https://mitoya.fr/" target="_blank" rel="noopener">Mitoya</a>, le logiciel des copropriétés en syndic bénévole</p></li>
+          <li><span class="app-blank" aria-hidden="true"></span><p>Borne, pour les travailleurs frontaliers<br><span class="tag">En conception</span></p></li>
+        </ul>
+        <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-title" style="padding-top:0">
+      <div class="container faq-grid">
+        <h2 id="faq-title">Ce qu’on me demande souvent</h2>
+        <div class="faq">
+          <details><summary>Combien coûte un site internet&nbsp;?</summary><p>Au tarif de lancement, un site d’une page commence à 390&nbsp;€ et un site vitrine de 3 à 5 pages à 690&nbsp;€, réservé aux 5 premiers clients. Le prix exact dépend des pages et des fonctions (prise de rendez-vous, plusieurs langues). <a class="link" href="/tarifs/">Voir tous les tarifs</a>. Le devis est gratuit et je réponds sous 48&nbsp;h.</p></details>
           <details><summary>Avec qui vais-je travailler&nbsp;?</summary><p>Avec moi, du premier échange à la maintenance. Je conçois, je code, je mets en ligne et je réponds moi-même à vos demandes. Pas de commercial, pas de sous-traitance.</p></details>
           <details><summary>Mon site sera-t-il visible sur Google&nbsp;?</summary><p>Oui. La mise en ligne comprend le référencement de base (titres, descriptions, données structurées, plan du site) et la création ou la mise à jour de votre fiche Google, pour que les clients de votre secteur vous trouvent.</p></details>
           <details><summary>Pouvez-vous reprendre un site existant&nbsp;?</summary><p>Oui. Je peux refaire un site existant ou simplement reprendre sa maintenance&nbsp;: mises à jour, corrections, sécurité et sauvegardes.</p></details>
@@ -227,33 +288,43 @@
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div class="contact-head">
-          <h2>Parlons de votre projet</h2>
+          <h2 id="contact-title">Parlons de votre projet</h2>
           <p class="lead">Un site à créer, à refaire ou à entretenir&nbsp;? Réponse sous 48&nbsp;h.</p>
-          <a href="/devis.html" class="btn btn-on-ink">Demander un devis gratuit</a>
+          <a href="/devis.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Demander un devis gratuit">Demander ma maquette offerte</a>
         </div>
         <div class="contact-lines">
           <a class="contact-big" href="tel:+33663972236">06 63 97 22 36</a>
           <a class="contact-big" href="mailto:contact@mknstudio.fr">contact@mknstudio.fr</a>
           <p class="contact-place">MKN Studio, Stotzheim (67140), Bas-Rhin</p>
-          <p id="avis" class="contact-avis">Déjà client&nbsp;? <a href="https://g.page/r/CfNFpqjbtWVZEBI/review" target="_blank" rel="noopener">Laisser un avis sur Google</a> aide d’autres artisans à me trouver.</p>
+          <p id="avis">Déjà client&nbsp;? <a class="link" href="https://g.page/r/CfNFpqjbtWVZEBI/review" target="_blank" rel="noopener">Laisser un avis sur Google</a> aide d’autres artisans à me trouver.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
+    <svg class="footer-peaks" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="peaks-line" d="M0 129 H330 L470 24 L610 129 M550 129 L670 58 L790 129 H1200"/><circle class="peaks-line" cx="740" cy="26" r="13"/></svg>
     <div class="container footer-inner">
-      <p class="signoff">À bientôt,<br><span class="signoff-name">MKN Studio</span></p>
+      <div>
+        <a href="/" class="logo" aria-label="MKN Studio, accueil">
+          <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+          <span class="logo-word">MKN<span>studio</span></span>
+        </a>
+        <p class="footer-sign">À bientôt, MKN Studio<br>Stotzheim, Alsace</p>
+      </div>
       <nav class="footer-nav" aria-label="Pages du site">
         <a href="/creation-site-vitrine/">Création de site vitrine</a>
         <a href="/tarifs/">Tarifs</a>
         <a href="/refonte-site-internet/">Refonte de site</a>
         <a href="/site-internet-artisan/">Site pour artisans</a>
+        <a href="/devis.html">Demande de devis</a>
+        <a href="/creation-site-internet-bas-rhin/">Bas-Rhin</a>
         <a href="https://www.facebook.com/mknstudio.fr" target="_blank" rel="noopener" aria-label="MKN Studio sur Facebook">Facebook</a>
         <a href="https://www.instagram.com/mknstudio.fr/" target="_blank" rel="noopener" aria-label="MKN Studio sur Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/company/mkn-studio" target="_blank" rel="noopener" aria-label="MKN Studio sur LinkedIn">LinkedIn</a>
         <a href="/mentions-legales.html">Mentions légales</a>
         <a href="/cgv.html">CGV</a>
         <a href="/confidentialite.html">Confidentialité</a>
@@ -263,8 +334,8 @@
   </footer>
 
   <div class="mobile-cta" role="region" aria-label="Contact rapide">
-    <a href="tel:+33663972236" class="btn btn-quiet">Appeler</a>
-    <a href="/devis.html" class="btn btn-primary">Devis gratuit</a>
+    <a href="tel:+33663972236" class="btn btn-line">Appeler</a>
+    <a href="/devis.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Devis gratuit">Ma maquette offerte</a>
   </div>
 
   <script src="/main.js"></script>
