@@ -19,7 +19,7 @@
   <meta name="author" content="MKN Studio">
   <meta name="application-name" content="MKN Studio">
   <meta name="apple-mobile-web-app-title" content="MKN Studio">
-  <meta name="theme-color" content="#FCF9F4">
+  <meta name="theme-color" content="#FAF5EC">
   <meta name="geo.region" content="FR-67">
   <meta name="geo.placename" content="Stotzheim, Bas-Rhin">
   <meta name="geo.position" content="48.378;7.493">
@@ -37,11 +37,9 @@
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/epilogue-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts-epilogue.css">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="preload" href="/fonts/fraunces-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site-v2.css">
   <!-- Mesure d'audience sans cookie (Plausible, hébergé dans l'UE) -->
   <script async src="https://plausible.io/js/pa-KmLsf2ivcXdz_w7Z_ScGn.js"></script>
   <script>
@@ -53,26 +51,23 @@
   <a class="skip" href="#top">Aller au contenu</a>
   <header class="site-header">
     <div class="container header-inner">
+      <a href="/" class="logo" aria-label="MKN Studio, accueil">
+        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+        <span class="logo-word">MKN<span>studio</span></span>
+      </a>
       <nav id="nav" class="nav" aria-label="Navigation principale">
         <a href="/creation-site-vitrine/">Création de sites</a>
         <a href="/#realisations">Réalisations</a>
         <a href="/tarifs/">Tarifs</a>
         <a href="/#contact">Contact</a>
-        <a href="/devis.html" class="nav-cta">Devis</a>
+        <p class="nav-lang"><a href="/creation-site-internet-molsheim/" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></p>
+        <a href="/devis.html" class="btn btn-orange nav-cta-mobile" data-offer-end="2027-02-15" data-after-text="Demander un devis gratuit">Demander ma maquette offerte</a>
       </nav>
-      <a href="/" class="logo" aria-label="MKN Studio, accueil">
-        <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
-        <span class="logo-word wordmark">MKN<span class="wordmark-studio">studio</span></span>
-      </a>
       <div class="header-end">
-        <nav class="lang" aria-label="Langue">
-          <a href="/creation-site-internet-molsheim/" hreflang="fr" lang="fr" aria-current="true">FR</a>
-          <a href="/en/" hreflang="en" lang="en">EN</a>
-          <a href="/de/" hreflang="de" lang="de">DE</a>
-        </nav>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
-          <span></span><span></span>
-        </button>
+        <a class="header-tel" href="tel:+33663972236" aria-label="Appeler le 06 63 97 22 36"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="tel-text">06 63 97 22 36</span></a>
+        <a href="/devis.html" class="btn btn-orange btn-sm header-cta" data-offer-end="2027-02-15" data-after-text="Demander un devis">Demander ma maquette offerte</a>
+        <nav class="lang" aria-label="Langue"><a href="/creation-site-internet-molsheim/" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
       </div>
     </div>
   </header>
@@ -156,18 +151,31 @@
       </div>
 
       <p class="prose" data-gap="xl">J’interviens aussi à <a href="/creation-site-internet-stotzheim/">Stotzheim</a>, à <a href="/creation-site-internet-obernai/">Obernai</a> et à <a href="/creation-site-internet-barr/">Barr</a>, et dans <a href="/creation-site-internet-bas-rhin/">tout le Bas-Rhin</a>. Les prix détaillés sont sur la page <a href="/tarifs/">tarifs</a>.</p>
+      <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
     </div>
   </main>
 
   <footer class="site-footer">
+    <svg class="footer-peaks" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="peaks-line" d="M0 129 H330 L470 24 L610 129 M550 129 L670 58 L790 129 H1200"/><circle class="peaks-line" cx="740" cy="26" r="13"/></svg>
     <div class="container footer-inner">
-      <p class="signoff">À bientôt,<br><span class="signoff-name">MKN Studio</span></p>
+      <div>
+        <a href="/" class="logo" aria-label="MKN Studio, accueil">
+          <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+          <span class="logo-word">MKN<span>studio</span></span>
+        </a>
+        <p class="footer-sign">À bientôt, MKN Studio<br>Stotzheim, Alsace</p>
+      </div>
       <nav class="footer-nav" aria-label="Pages du site">
         <a href="/">Accueil</a>
         <a href="/creation-site-vitrine/">Création de site vitrine</a>
         <a href="/tarifs/">Tarifs</a>
         <a href="/refonte-site-internet/">Refonte de site</a>
         <a href="/site-internet-artisan/">Site pour artisans</a>
+        <a href="/devis.html">Demande de devis</a>
+        <a href="/creation-site-internet-bas-rhin/">Bas-Rhin</a>
+        <a href="https://www.facebook.com/mknstudio.fr" target="_blank" rel="noopener" aria-label="MKN Studio sur Facebook">Facebook</a>
+        <a href="https://www.instagram.com/mknstudio.fr/" target="_blank" rel="noopener" aria-label="MKN Studio sur Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/company/mkn-studio" target="_blank" rel="noopener" aria-label="MKN Studio sur LinkedIn">LinkedIn</a>
         <a href="/mentions-legales.html">Mentions légales</a>
         <a href="/cgv.html">CGV</a>
         <a href="/confidentialite.html">Confidentialité</a>
@@ -177,8 +185,8 @@
   </footer>
 
   <div class="mobile-cta" role="region" aria-label="Contact rapide">
-    <a href="tel:+33663972236" class="btn btn-quiet">Appeler</a>
-    <a href="/devis.html" class="btn btn-primary">Devis gratuit</a>
+    <a href="tel:+33663972236" class="btn btn-line">Appeler</a>
+    <a href="/devis.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Devis gratuit">Ma maquette offerte</a>
   </div>
 
   <script src="/main.js"></script>

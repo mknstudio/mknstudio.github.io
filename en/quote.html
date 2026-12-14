@@ -23,7 +23,7 @@
   <meta name="author" content="MKN Studio">
   <meta name="application-name" content="MKN Studio">
   <meta name="apple-mobile-web-app-title" content="MKN Studio">
-  <meta name="theme-color" content="#FCF9F4">
+  <meta name="theme-color" content="#FAF5EC">
   <meta name="geo.region" content="FR-67">
   <meta name="geo.placename" content="Stotzheim, Bas-Rhin">
   <meta name="geo.position" content="48.378;7.493">
@@ -38,11 +38,9 @@
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/epilogue-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts-epilogue.css">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="preload" href="/fonts/fraunces-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site-v2.css">
   <!-- Mesure d'audience sans cookie (Plausible, hébergé dans l'UE) -->
   <script async src="https://plausible.io/js/pa-KmLsf2ivcXdz_w7Z_ScGn.js"></script>
   <script>
@@ -54,31 +52,28 @@
   <a class="skip" href="#top">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <nav id="nav" class="nav" aria-label="Main navigation">
-        <a href="/en/#apps">Apps</a>
-        <a href="/en/#work">Websites</a>
-        <a href="/en/#approach">Approach</a>
-        <a href="/en/#contact">Contact</a>
-        <a href="/en/quote.html" class="nav-cta" aria-current="page">Quote</a>
-      </nav>
-      <a href="/en/" class="logo" aria-label="MKN Studio">
+      <a href="/en/" class="logo" aria-label="MKN Studio, home">
         <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
-        <span class="logo-word wordmark">MKN<span class="wordmark-studio">studio</span></span>
+        <span class="logo-word">MKN<span>studio</span></span>
       </a>
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <a href="/en/#services">Websites</a>
+        <a href="/en/#work">Recent work</a>
+        <a href="/en/#pricing">Pricing</a>
+        <a href="/en/#contact">Contact</a>
+        <p class="nav-lang"><a href="/devis.html" hreflang="fr" lang="fr">FR</a><a href="/en/quote.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="/de/angebot.html" hreflang="de" lang="de">DE</a></p>
+        <a href="/en/quote.html" class="btn btn-orange nav-cta-mobile" data-offer-end="2027-02-15" data-after-text="Request a quote">Request my free mock-up</a>
+      </nav>
       <div class="header-end">
-        <nav class="lang" aria-label="Language">
-          <a href="/devis.html" hreflang="fr" lang="fr">FR</a>
-        <a href="/en/quote.html" hreflang="en" lang="en" aria-current="true">EN</a>
-        <a href="/de/angebot.html" hreflang="de" lang="de">DE</a>
-        </nav>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-          <span></span><span></span>
-        </button>
+        <a class="header-tel" href="tel:+33663972236" aria-label="Call +33 6 63 97 22 36"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="tel-text">+33 6 63 97 22 36</span></a>
+        <a href="/en/quote.html" class="btn btn-orange btn-sm header-cta" data-offer-end="2027-02-15" data-after-text="Request a quote">Request my free mock-up</a>
+        <nav class="lang" aria-label="Language"><a href="/devis.html" hreflang="fr" lang="fr">FR</a><a href="/en/quote.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="/de/angebot.html" hreflang="de" lang="de">DE</a></nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
       </div>
     </div>
   </header>
 
-  <main class="quote">
+  <main id="top" class="quote">
     <div class="container">
       <h1>Request a quote</h1>
       <p class="lead">Describe your project in a few lines. Quotes are free and with no obligation, reply within 48 hours.</p>
@@ -177,16 +172,28 @@
   </main>
 
   <footer class="site-footer">
+    <svg class="footer-peaks" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="peaks-line" d="M0 129 H330 L470 24 L610 129 M550 129 L670 58 L790 129 H1200"/><circle class="peaks-line" cx="740" cy="26" r="13"/></svg>
     <div class="container footer-inner">
-      <p class="signoff">Talk soon,<br><span class="signoff-name">MKN Studio</span></p>
+      <div>
+        <a href="/en/" class="logo" aria-label="MKN Studio, home">
+          <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+          <span class="logo-word">MKN<span>studio</span></span>
+        </a>
+        <p class="footer-sign">Talk soon, MKN Studio<br>Stotzheim, Alsace</p>
+      </div>
       <nav class="footer-nav" aria-label="Site pages">
+        <a href="/en/">Home</a>
+        <a href="/en/quote.html">Request a quote</a>
+        <a href="/creation-site-vitrine/" hreflang="fr">Showcase websites (FR)</a>
+        <a href="/tarifs/" hreflang="fr">Pricing (FR)</a>
         <a href="https://www.facebook.com/mknstudio.fr" target="_blank" rel="noopener" aria-label="MKN Studio on Facebook">Facebook</a>
         <a href="https://www.instagram.com/mknstudio.fr/" target="_blank" rel="noopener" aria-label="MKN Studio on Instagram">Instagram</a>
-        <a href="/en/">Back to home</a>
+        <a href="https://www.linkedin.com/company/mkn-studio" target="_blank" rel="noopener" aria-label="MKN Studio on LinkedIn">LinkedIn</a>
         <a href="/en/legal-notice.html">Legal notice</a>
         <a href="/en/privacy.html">Privacy</a>
+        <a href="/cgv.html" hreflang="fr">Terms of sale (FR)</a>
       </nav>
-      <p class="footer-legal">© <span id="year">2026</span> MKN Studio, SIREN 131&nbsp;694&nbsp;721</p>
+      <p class="footer-legal">© <span id="year">2026</span> MKN Studio, SIREN 131&nbsp;694&nbsp;721, Stotzheim, Alsace</p>
     </div>
   </footer>
 
