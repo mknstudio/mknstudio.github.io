@@ -25,7 +25,7 @@
   <meta name="author" content="MKN Studio">
   <meta name="application-name" content="MKN Studio">
   <meta name="apple-mobile-web-app-title" content="MKN Studio">
-  <meta name="theme-color" content="#FCF9F4">
+  <meta name="theme-color" content="#FAF5EC">
   <meta name="geo.region" content="FR-67">
   <meta name="geo.placename" content="Stotzheim, Bas-Rhin">
   <meta name="geo.position" content="48.378;7.493">
@@ -43,11 +43,9 @@
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/epilogue-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts-epilogue.css">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="preload" href="/fonts/fraunces-opsz.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site-v2.css">
   <!-- Mesure d'audience sans cookie (Plausible, hébergé dans l'UE) -->
   <script async src="https://plausible.io/js/pa-KmLsf2ivcXdz_w7Z_ScGn.js"></script>
   <script>
@@ -55,30 +53,27 @@
     plausible.init()
   </script>
 </head>
-<body>
+<body class="has-mobile-cta">
   <a class="skip" href="#top">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <nav id="nav" class="nav" aria-label="Main navigation">
-        <a href="#work">Websites</a>
-        <a href="#apps">Apps</a>
-        <a href="#approach">Approach</a>
-        <a href="#contact">Contact</a>
-        <a href="/en/quote.html" class="nav-cta">Quote</a>
-      </nav>
-      <a href="#top" class="logo" aria-label="MKN Studio">
+      <a href="/en/" class="logo" aria-label="MKN Studio, home">
         <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
-        <span class="logo-word wordmark">MKN<span class="wordmark-studio">studio</span></span>
+        <span class="logo-word">MKN<span>studio</span></span>
       </a>
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <a href="#services">Websites</a>
+        <a href="#work">Recent work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <p class="nav-lang"><a href="/" hreflang="fr" lang="fr">FR</a><a href="/en/" hreflang="en" lang="en" aria-current="true">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></p>
+        <a href="/en/quote.html" class="btn btn-orange nav-cta-mobile" data-offer-end="2027-02-15" data-after-text="Request a quote">Request my free mock-up</a>
+      </nav>
       <div class="header-end">
-        <nav class="lang" aria-label="Language">
-          <a href="/" hreflang="fr" lang="fr">FR</a>
-        <a href="/en/" hreflang="en" lang="en" aria-current="true">EN</a>
-        <a href="/de/" hreflang="de" lang="de">DE</a>
-        </nav>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-          <span></span><span></span>
-        </button>
+        <a class="header-tel" href="tel:+33663972236" aria-label="Call +33 6 63 97 22 36"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="tel-text">+33 6 63 97 22 36</span></a>
+        <a href="/en/quote.html" class="btn btn-orange btn-sm header-cta" data-offer-end="2027-02-15" data-after-text="Request a quote">Request my free mock-up</a>
+        <nav class="lang" aria-label="Language"><a href="/" hreflang="fr" lang="fr">FR</a><a href="/en/" hreflang="en" lang="en" aria-current="true">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
       </div>
     </div>
   </header>
@@ -86,120 +81,210 @@
   <main id="top">
     <section class="hero">
       <div class="container hero-grid">
-        <h1>Custom websites made in Alsace</h1>
-        <div class="hero-side">
-          <p class="lead">Websites for craftspeople, shops and small businesses, from a studio in Stotzheim.</p>
-          <div class="hero-actions">
-            <a href="/en/quote.html" class="btn btn-primary">Request a quote</a>
-            <a href="#contact" class="btn btn-quiet">Get in touch</a>
+        <div class="hero-text">
+          <p class="eyebrow">Custom websites in Alsace, France</p>
+          <h1>A website that brings in customers, not headaches</h1>
+          <p class="lead">For craftspeople, shops and independents in the Pays de Barr and central Alsace: a clear, fast website that is easy to find, built directly with the developer who codes it.</p>
+          <div class="hero-cta">
+            <a href="/en/quote.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Request a quote">Request my free mock-up</a>
+            <p class="price-tag"><span class="from">One-page website</span><span class="amount">from €390</span><span class="note">launch price</span></p>
           </div>
+          <ul class="badges" aria-label="At a glance">
+            <li class="badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>No WordPress</li>
+            <li class="badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>Reply within 48 h</li>
+            <li class="badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 14s5-4.3 5-8A5 5 0 0 0 3 6c0 3.7 5 8 5 8z"/><circle cx="8" cy="6" r="1.8"/></svg>Stotzheim, Alsace</li>
+          </ul>
+        </div>
+        <figure class="hero-photo">
+          <picture><source media="(max-width: 900px)" srcset="/assets/photos/atelier-paysage.webp" width="1200" height="800"><img src="/assets/photos/atelier-portrait.webp" alt="Two craftsmen in dungarees leaning over a drawing on the workbench of a workshop lit by large windows" width="960" height="1200" fetchpriority="high"></picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Why an independent developer">
+      <div class="container band-grid">
+        <div class="band-item"><h3>One person to talk to</h3><p>The person who listens to you is the one who writes the code. No sales rep, no subcontracting.</p></div>
+        <div class="band-item"><h3>Made to measure, not a theme</h3><p>Written for your business, fast, with no plugins to update.</p></div>
+        <div class="band-item"><h3>A small-business budget</h3><p>No agency overheads. A detailed quote and a mock-up before you sign.</p></div>
+      </div>
+    </section>
+
+    <section id="services" class="section" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Who it is for</p>
+          <h2 id="activities-title">Websites for people who work with their hands</h2>
+          <p>Your trade, your prices, your contact details, designed first for your customers’ phones.</p>
+        </div>
+        <ul class="activities">
+          <li class="activity"><picture><source media="(max-width: 900px)" srcset="/assets/photos/batiment-paysage.webp" width="900" height="600"><img src="/assets/photos/batiment-portrait.webp" alt="Alsatian half-timbered house painted blue, with white shutters and window boxes of geraniums" width="640" height="800" loading="lazy"></picture><h3>Building trades</h3><p>Your work in photos, the area you cover and a quote form that asks the right questions.</p></li>
+          <li class="activity"><picture><source media="(max-width: 900px)" srcset="/assets/photos/boulangerie-paysage.webp" width="900" height="600"><img src="/assets/photos/boulangerie-portrait.webp" alt="Two bakers in orange aprons shaping dough on a floured worktop" width="640" height="800" loading="lazy"></picture><h3>Shops and producers</h3><p>Products, opening hours, news and click-and-collect, readable in two seconds.</p></li>
+          <li class="activity"><picture><source media="(max-width: 900px)" srcset="/assets/photos/restaurant-paysage.webp" width="900" height="600"><img src="/assets/photos/restaurant-portrait.webp" alt="Waiter taking an order on the terrace of an Alsatian restaurant, between flower boxes and an awning" width="640" height="800" loading="lazy"></picture><h3>Restaurants, guesthouses and wineries</h3><p>Menu, rooms or wines, in French, German and English when your guests come from elsewhere.</p></li>
+          <li class="activity"><picture><source media="(max-width: 900px)" srcset="/assets/photos/beaute-paysage.webp" width="900" height="600"><img src="/assets/photos/beaute-portrait.webp" alt="Nail technician in a mask giving a pedicure, the client’s foot resting on a towel" width="640" height="800" loading="lazy"></picture><h3>Beauty and services</h3><p>Treatments, prices and free slots shown live, with online booking.</p></li>
+        </ul>
+        <p class="activities-foot"><a class="link" href="/creation-site-vitrine/" hreflang="fr">Showcase websites (in French)</a><a class="link" href="/refonte-site-internet/" hreflang="fr">Website redesign (in French)</a></p>
+        <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
+      </div>
+    </section>
+
+    <section id="work" class="section work" aria-labelledby="work-title">
+      <div class="container work-grid">
+        <div class="work-text">
+          <p class="eyebrow">Recent work</p>
+          <div class="work-client">
+            <picture><source srcset="/assets/clients/winny-studio.webp" type="image/webp"><img src="/assets/clients/winny-studio.png" alt="Winny Studio logo" width="35" height="58" loading="lazy"></picture>
+            <div><h2 id="work-title">Winny Studio</h2><p class="meta">Nail salon in Kandel, Germany</p></div>
+          </div>
+          <ul class="work-points">
+            <li>German and English website</li>
+            <li>Prices editable without touching code</li>
+            <li>Free slots shown live</li>
+            <li>Bookings confirmed on WhatsApp</li>
+          </ul>
+          <a class="link" href="https://winnystudio.de/" target="_blank" rel="noopener">Visit winnystudio.de</a>
+        </div>
+        <figure class="browser">
+          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>winnystudio.de</span></div>
+          <img src="/assets/clients/winny-studio-site.webp" alt="Winny Studio home page: the title “Ihre Nägel, unsere Signatur”, a gold logo and a booking button" width="960" height="600" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="pricing" class="section" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Clear prices, shown before the quote</h2>
+          <p>Launch price for the first 5 clients. The domain name stays in your name.</p>
+        </div>
+        <div class="prices">
+          <article class="price">
+            <h3>Essential</h3>
+            <p class="amount">€390<small>launch price</small></p>
+            <p class="after">then €590</p>
+            <ul><li>One long page presenting your business</li><li>Call button and contact form</li><li>Google listing and basic SEO</li></ul>
+          </article>
+          <article class="price price-main">
+            <h3>Showcase</h3>
+            <p class="amount">€690<small>launch price</small></p>
+            <p class="after">then €990</p>
+            <ul><li>3 to 5 pages: home, services, work, contact</li><li>Photo gallery and prices</li><li>Everything in Essential</li></ul>
+          </article>
+          <article class="price">
+            <h3>Made to measure</h3>
+            <p class="amount">from €1,290<small>launch price</small></p>
+            <p class="after">then from €1,690</p>
+            <ul><li>Booking or live free slots</li><li>Website in French, German and English</li><li>A feature built for your trade</li></ul>
+          </article>
+        </div>
+        <div class="offer promo" data-until="2027-02-15">
+          <p><strong>A mock-up of your home page, free</strong> until 15&nbsp;February 2027 for the first 5 clients: see your future website before you commit, with no obligation.</p>
+          <a href="/en/quote.html" class="btn btn-orange">Request my free mock-up</a>
+        </div>
+        <p class="price-legal">Prices in euros, VAT not applicable (article 293&nbsp;B of the French tax code). <a class="link" href="/tarifs/" hreflang="fr">Full pricing and maintenance (in French)</a></p>
+        <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
+      </div>
+    </section>
+
+    <section id="approach" class="section" aria-labelledby="steps-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head"><h2 id="steps-title">Your website in five steps</h2></div>
+        <ol class="steps">
+          <li><strong>You describe your project</strong><span>In a few lines or over the phone.</span></li>
+          <li><strong>I show you a mock-up</strong><span>Of your home page, before any commitment.</span></li>
+          <li><strong>We build the site together</strong><span>Copy, photos, colours: you approve each step.</span></li>
+          <li><strong>I put it online</strong><span>With the domain, business email and Google listing.</span></li>
+          <li><strong>I look after it</strong><span>So it stays up to date, fast and secure.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="towns" class="section towns" aria-labelledby="towns-title" style="background:var(--cream-2)">
+      <div class="container towns-grid">
+        <div class="section-head" style="margin-bottom:0">
+          <p class="eyebrow">Close to you</p>
+          <h2 id="towns-title">Based in Stotzheim, between Obernai and Sélestat</h2>
+          <p>We can meet in person when it helps, or do everything remotely. Your website in French, German and English.</p>
+          <p>Local pages are in French.</p>
+        </div>
+        <div class="towns-cols">
+          <div><h3>Around Stotzheim</h3><ul><li><a href="/creation-site-internet-stotzheim/" hreflang="fr">Stotzheim</a></li><li><a href="/creation-site-internet-barr/" hreflang="fr">Barr</a></li><li><a href="/creation-site-internet-epfig/" hreflang="fr">Epfig</a></li><li><a href="/creation-site-internet-benfeld/" hreflang="fr">Benfeld</a></li><li><a href="/creation-site-internet-obernai/" hreflang="fr">Obernai</a></li><li><a href="/creation-site-internet-selestat/" hreflang="fr">Sélestat</a></li><li><a href="/creation-site-internet-erstein/" hreflang="fr">Erstein</a></li><li><a href="/creation-site-internet-molsheim/" hreflang="fr">Molsheim</a></li></ul></div>
+          <div><h3>Further afield, in person or remotely</h3><ul><li><a href="/creation-site-internet-strasbourg/" hreflang="fr">Strasbourg</a></li><li><a href="/creation-site-internet-colmar/" hreflang="fr">Colmar</a></li><li><a href="/creation-site-internet-mulhouse/" hreflang="fr">Mulhouse</a></li><li><a href="/creation-site-internet-bas-rhin/" hreflang="fr">All of the Bas-Rhin</a></li></ul></div>
         </div>
       </div>
     </section>
 
-    <section id="work" class="bento-section" aria-label="Recent work and services">
-      <div class="container bento">
-        <article class="tile tile-work">
-          <figure class="shot" data-slot="winny" data-kind="product" data-alt="Winny Studio, high-resolution capture">
-            <img src="/assets/clients/winny-studio-site.jpg" alt="Winny Studio website home page" width="960" height="600" fetchpriority="high">
-          </figure>
-          <div class="work-body">
-            <div class="work-head">
-              <picture><source srcset="/assets/clients/winny-studio.webp" type="image/webp"><img class="work-logo" src="/assets/clients/winny-studio.png" alt="Winny Studio logo" width="35" height="58" loading="lazy"></picture>
-              <div>
-                <h2 class="tile-title">Winny Studio</h2>
-                <p class="meta">Nail salon in Kandel, Germany</p>
-              </div>
-            </div>
-            <p>A German and English website: prices editable without code, free slots shown live, bookings confirmed on WhatsApp.</p>
-            <a class="text-link" href="https://winnystudio.de" target="_blank" rel="noopener">Visit winnystudio.de</a>
-          </div>
-        </article>
-
-        <article class="tile tile-promo promo" data-until="2027-02-15">
-          <h2 class="tile-title">A simple mock-up of your website, on the house.</h2>
-          <p>See your home page before you commit, free and with no strings attached.</p>
-          <p class="promo-foot"><span class="tag tag--in">Open</span> until 15&nbsp;February 2027</p>
-          <a class="text-link" href="/en/quote.html">Request my mock-up</a>
-        </article>
-
-        <article class="tile tile-price">
-          <h3>Design and build</h3>
-          <p>Copy, design, mobile version, several languages if needed. You approve every step.</p>
-        </article>
-
-        <article class="tile tile-service tile-half">
-          <h3>Going live</h3>
-          <p>Domain, hosting, business email, basic SEO, Google listing and legal pages.</p>
-        </article>
-        <article class="tile tile-service tile-half">
-          <h3>Maintenance</h3>
-          <p>Updates, fixes, security, backups. One contact person, reachable directly.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="apps" class="apps-section">
+    <section id="apps" class="section" aria-labelledby="apps-title">
       <div class="container">
-        <h2>Apps and software</h2>
-        <ul class="app-rows">
-          <li>
-            <div class="app-name"><img src="/assets/apps/vitanimo.png" alt="Vitanimo icon" width="48" height="48" loading="lazy"><div><h3>Vitanimo</h3><p class="meta">Mobile app for Android</p></div></div>
-            <p class="app-text">A health record for your cat or dog: vaccines, treatments with reminders, weight, documents. Free.</p>
-            <div class="app-meta"><span class="tag tag--in">Available</span><span class="app-links"><a href="https://play.google.com/store/apps/details?id=app.vitanimo" target="_blank" rel="noopener">Google Play</a><a href="https://www.vitanimo.app" target="_blank" rel="noopener">vitanimo.app</a></span><span class="meta">App Store coming soon</span></div>
-          </li>
-          <li>
-            <div class="app-name"><img src="/assets/apps/mitoya.svg" alt="Mitoya icon" width="48" height="48" loading="lazy"><div><h3>Mitoya</h3><p class="meta">Web software, France</p></div></div>
-            <p class="app-text">For small French co-ownership buildings run without a property manager: charges, decisions, documents. In French.</p>
-            <div class="app-meta"><span class="tag tag--in">Available</span><span class="app-links"><a href="https://mitoya.fr" target="_blank" rel="noopener">mitoya.fr</a><a href="https://mitoya.fr/" hreflang="fr">About Mitoya (FR)</a></span><span class="meta">Mobile app later</span></div>
-          </li>
-          <li>
-            <div class="app-name"><span class="app-blank" aria-hidden="true"></span><div><h3>Borne</h3><p class="meta">Project</p></div></div>
-            <p class="app-text">For cross-border commuters: count remote-working days and see tax thresholds before you cross them.</p>
-            <div class="app-meta"><span class="tag tag--out">In design</span><span class="meta">Germany and Switzerland</span></div>
-          </li>
+        <div class="section-head"><p class="eyebrow">Home-made</p><h2 id="apps-title">My own software</h2></div>
+        <ul class="apps">
+          <li><img src="/assets/apps/vitanimo.png" alt="" width="40" height="40" loading="lazy"><p><a class="link" href="https://www.vitanimo.app" target="_blank" rel="noopener">Vitanimo</a>, a health record for cats and dogs (Android) · <a class="link" href="https://play.google.com/store/apps/details?id=app.vitanimo" target="_blank" rel="noopener">Google Play</a></p></li>
+          <li><img src="/assets/apps/mitoya.svg" alt="" width="40" height="40" loading="lazy"><p><a class="link" href="https://mitoya.fr/" target="_blank" rel="noopener" hreflang="fr">Mitoya</a>, software for French co-ownership buildings run by volunteers (in French)</p></li>
+          <li><span class="app-blank" aria-hidden="true"></span><p>Borne, for cross-border commuters<br><span class="tag">In design</span></p></li>
         </ul>
+        <div class="peaks-rule" aria-hidden="true"><svg viewBox="0 0 64 40"><path class="peaks-line" d="M2 38 L20 6 L38 38 M28 38 L44 14 L62 38"/><circle class="peaks-line" cx="54" cy="7" r="4"/></svg></div>
       </div>
     </section>
 
-    <section id="approach" class="why">
-      <div class="container why-grid">
-        <h2>The approach</h2>
-        <dl class="ruled rows">
-          <div><dt>One problem, one app</dt><dd>Every app starts from a real need, often one lived first-hand.</dd></div>
-          <div><dt>Your data stays yours</dt><dd>Minimal collection, no reselling, GDPR compliant, policies written for humans.</dd></div>
-          <div><dt>Designed and maintained in France</dt><dd>An independent studio in Alsace, reachable directly, no support loop.</dd></div>
-        </dl>
+    <section id="faq" class="section" aria-labelledby="faq-title" style="padding-top:0">
+      <div class="container faq-grid">
+        <h2 id="faq-title">Questions I often get</h2>
+        <div class="faq">
+          <details><summary>How much does a website cost?</summary><p>At the launch price, a one-page website starts at €390 and a 3 to 5 page website at €690, for the first 5 clients. The exact price depends on the pages and features (booking, several languages). The quote is free and I reply within 48 hours.</p></details>
+          <details><summary>Who will I be working with?</summary><p>With me, from the first conversation to maintenance. I design, code, put the site online and answer your requests myself. No sales rep, no subcontracting.</p></details>
+          <details><summary>Will my website show up on Google?</summary><p>Yes. Going live includes basic SEO (titles, descriptions, structured data, sitemap) and creating or updating your Google Business Profile, so customers in your area can find you.</p></details>
+          <details><summary>Can you take over an existing website?</summary><p>Yes. I can rebuild an existing website or simply take over its maintenance: updates, fixes, security and backups.</p></details>
+          <details><summary>I don’t have a logo. Is that a problem?</summary><p>No. I can design your logo and visual identity along with the website.</p></details>
+          <details><summary>Do you work outside Alsace?</summary><p>Yes. I am based in Stotzheim, Alsace, and the whole project can also be done remotely.</p></details>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div class="contact-head">
-          <h2>Write to me</h2>
-          <p class="lead">A website, maintenance to take over, a question about an app? I reply within 48 hours, in English or French.</p>
-          <a href="/en/quote.html" class="btn btn-on-ink">Request a quote</a>
+          <h2 id="contact-title">Let’s talk about your project</h2>
+          <p class="lead">A website to create, rebuild or maintain? I reply within 48 hours, in English or French.</p>
+          <a href="/en/quote.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Request a quote">Request my free mock-up</a>
         </div>
         <div class="contact-lines">
+          <a class="contact-big" href="tel:+33663972236">+33 6 63 97 22 36</a>
           <a class="contact-big" href="mailto:contact@mknstudio.fr">contact@mknstudio.fr</a>
-          <p class="contact-place">MKN Studio, Stotzheim (67140), Alsace</p>
+          <p class="contact-place">MKN Studio, Stotzheim (67140), Alsace, France</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
+    <svg class="footer-peaks" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="peaks-line" d="M0 129 H330 L470 24 L610 129 M550 129 L670 58 L790 129 H1200"/><circle class="peaks-line" cx="740" cy="26" r="13"/></svg>
     <div class="container footer-inner">
-      <p class="signoff">Talk soon,<br><span class="signoff-name">MKN Studio</span></p>
+      <div>
+        <a href="/en/" class="logo" aria-label="MKN Studio, home">
+          <svg class="logo-svg" viewBox="0 0 120 100" aria-hidden="true"><path class="peak-1" d="M4 94 L38 14 L72 94 Z"/><path class="peak-2" d="M44 94 L78 30 L112 94 Z"/><circle class="sun" cx="96" cy="16" r="10"/></svg>
+          <span class="logo-word">MKN<span>studio</span></span>
+        </a>
+        <p class="footer-sign">Talk soon, MKN Studio<br>Stotzheim, Alsace</p>
+      </div>
       <nav class="footer-nav" aria-label="Site pages">
+        <a href="/en/quote.html">Request a quote</a>
+        <a href="/creation-site-vitrine/" hreflang="fr">Showcase websites (FR)</a>
+        <a href="/tarifs/" hreflang="fr">Pricing (FR)</a>
         <a href="https://www.facebook.com/mknstudio.fr" target="_blank" rel="noopener" aria-label="MKN Studio on Facebook">Facebook</a>
         <a href="https://www.instagram.com/mknstudio.fr/" target="_blank" rel="noopener" aria-label="MKN Studio on Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/company/mkn-studio" target="_blank" rel="noopener" aria-label="MKN Studio on LinkedIn">LinkedIn</a>
         <a href="/en/legal-notice.html">Legal notice</a>
         <a href="/en/privacy.html">Privacy</a>
+        <a href="/cgv.html" hreflang="fr">Terms of sale (FR)</a>
       </nav>
-      <p class="footer-legal">© <span id="year">2026</span> MKN Studio, SIREN 131&nbsp;694&nbsp;721</p>
+      <p class="footer-legal">© <span id="year">2026</span> MKN Studio, SIREN 131&nbsp;694&nbsp;721, Stotzheim, Alsace</p>
     </div>
   </footer>
+
+  <div class="mobile-cta" role="region" aria-label="Quick contact">
+    <a href="tel:+33663972236" class="btn btn-line">Call</a>
+    <a href="/en/quote.html" class="btn btn-orange" data-offer-end="2027-02-15" data-after-text="Quote">Free mock-up</a>
+  </div>
 
   <script src="/main.js"></script>
 </body>
