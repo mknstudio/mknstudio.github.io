@@ -1,0 +1,122 @@
+/* MKN Studio — micro-animations (déc. 2026)
+   Bouton magnétique, lumière sous le curseur, cartes inclinables, apparition au défilement,
+   en-tête qui se compacte, retours au survol, menu déroulant, curseur personnalisé, retour en haut.
+   Tout est coupé si le visiteur a demandé « réduire les animations » dans son système. */
+
+/* ---------- 5. En-tête collant : il se compacte et prend une ombre quand on défile ---------- */
+.site-header { transition: box-shadow 0.3s var(--ease), background-color 0.3s var(--ease); }
+.site-header .header-inner { transition: min-height 0.3s var(--ease); }
+.site-header.is-scrolled { background: var(--cream); box-shadow: 0 10px 28px -18px rgba(27, 23, 64, 0.35); }
+@media (min-width: 561px) { .site-header.is-scrolled .header-inner { min-height: 64px; } }
+
+/* ---------- 6. Retours au survol ---------- */
+.btn { transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease), box-shadow 0.25s var(--ease), transform 0.35s var(--ease); transform: translate3d(var(--mx, 0px), calc(var(--my, 0px) + var(--lift, 0px)), 0) scale(var(--press, 1)); }
+.btn:hover { --lift: -2px; }
+.btn-orange:hover, .btn-primary:hover { box-shadow: 0 12px 24px -12px rgba(242, 92, 5, 0.6); }
+.btn:active { --press: 0.97; --lift: 0px; transition-duration: 0.08s; }
+
+/* Liens du menu : le soulignement orange se dessine de gauche à droite */
+@media (min-width: 1241px) {
+  .nav > a:not(.btn), .nav-drop-link { text-decoration: none; background: linear-gradient(var(--orange), var(--orange)) left calc(100% - 4px) / 0 1.5px no-repeat; transition: background-size 0.3s var(--ease), color 0.2s; }
+  .nav > a:not(.btn):hover, .nav .nav-drop-link:hover, .nav .nav-drop:focus-within .nav-drop-link { text-decoration: none; background-size: 100% 1.5px; color: var(--ink); }
+}
+
+/* Cartes : légère montée au survol (les cartes inclinables ont leur propre mouvement) */
+.activity, .price, .price-card, .service, .apps li { transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.2s var(--ease); }
+@media (hover: hover) {
+  .price:hover, .price-card:hover, .service:hover, .apps li:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -22px rgba(27, 23, 64, 0.35); border-color: var(--line-strong); }
+  .activity:hover { transform: translateY(-4px); }
+  .activity img { transition: transform 0.6s var(--ease); }
+  .activity:hover img { transform: scale(1.02); }
+}
+
+/* ---------- 2. Lumière sous le curseur (reflet chaud, pas de halo néon) ---------- */
+.price, .price-card, .service, .apps li, .work-card { position: relative; isolation: isolate; }
+.price::before, .price-card::before, .service::before, .apps li::before, .work-card::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 0.35s var(--ease);
+  background: radial-gradient(220px circle at var(--sx, 50%) var(--sy, 50%), rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0) 70%);
+}
+.price:hover::before, .price-card:hover::before, .service:hover::before, .apps li:hover::before, .work-card:hover::before { opacity: 1; }
+
+/* ---------- 3. Cartes inclinables ---------- */
+[data-tilt] { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 0.5s var(--ease), border-color 0.2s var(--ease), box-shadow 0.4s var(--ease); will-change: transform; }
+[data-tilt].is-tilting { transition: transform 0.12s linear, border-color 0.2s var(--ease), box-shadow 0.4s var(--ease); }
+.browser[data-tilt].is-tilting { box-shadow: 0 36px 60px -28px rgba(27, 23, 64, 0.38); }
+
+/* ---------- 4. Apparition au défilement ---------- */
+.js-motion [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); transition-delay: var(--reveal-delay, 0ms); }
+.js-motion [data-reveal].is-in { opacity: 1; transform: none; }
+/* Une fois apparu, le script retire data-reveal : l'élément retrouve ses propres transitions (survol, inclinaison) */
+
+/* ---------- 7. Menu déroulant « Création de sites » ---------- */
+.nav-drop { position: relative; display: flex; align-items: center; gap: 2px; }
+.nav-drop-link { font-weight: 500; font-size: 0.9688rem; color: var(--ink-2); text-decoration: none; padding-block: 8px; white-space: nowrap; }
+.nav-drop-btn { display: inline-grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); cursor: pointer; }
+.nav-drop-btn:hover { background: var(--cream-2); }
+.nav-drop-btn svg { width: 14px; height: 14px; transition: transform 0.25s var(--ease); }
+.nav-drop-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.nav-drop-menu { display: grid; }
+.nav-drop-menu > div { display: grid; min-height: 0; }
+.nav-drop-menu a { display: block; }
+.nav-drop-menu a { text-decoration: none; color: var(--ink-2); }
+.nav-drop-menu a span { display: block; font-size: 0.8438rem; color: var(--muted); font-weight: 400; }
+
+@media (min-width: 1241px) {
+  .nav-drop-menu {
+    position: absolute; top: calc(100% + 10px); left: -18px; z-index: 310; min-width: 290px; padding: 8px;
+    background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 24px 48px -24px rgba(27, 23, 64, 0.35);
+    opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 0.2s var(--ease), transform 0.25s var(--ease), visibility 0s linear 0.25s;
+  }
+  .nav-drop-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; } /* pont pour la souris */
+  .nav-drop:hover .nav-drop-menu, .nav-drop-btn[aria-expanded="true"] + .nav-drop-menu { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .nav-drop-menu a { padding: 10px 12px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.9375rem; color: var(--ink); white-space: normal; }
+  .nav-drop-menu a:hover, .nav-drop-menu a:focus-visible { background: var(--cream-2); text-decoration: none; }
+  .nav-drop-menu a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--orange); }
+}
+
+@media (max-width: 1240px) {
+  .nav-drop { flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+  .nav .nav-drop-link { flex: 1; padding-block: 14px; border-bottom: 0; font-size: 1.0625rem; }
+  .nav-drop-btn { width: 44px; height: 44px; }
+  .nav-drop-menu { flex-basis: 100%; grid-template-rows: 0fr; overflow: hidden; transition: grid-template-rows 0.3s var(--ease); }
+  .nav-drop-menu > div { min-height: 0; display: grid; }
+  .nav-drop-btn[aria-expanded="true"] + .nav-drop-menu { grid-template-rows: 1fr; }
+  .nav .nav-drop-menu a { padding: 10px 0 10px 16px; border-bottom: 0; border-left: 2px solid var(--line); font-size: 1rem; }
+  .nav .nav-drop-menu a:last-child { margin-bottom: 12px; }
+}
+
+/* ---------- 8. Curseur personnalisé (souris uniquement) ---------- */
+.cursor-dot, .cursor-ring { position: fixed; left: 0; top: 0; z-index: 900; pointer-events: none; border-radius: 50%; opacity: 0; transition: opacity 0.2s, width 0.25s var(--ease), height 0.25s var(--ease), margin 0.25s var(--ease), background-color 0.25s, border-color 0.25s; }
+.cursor-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: var(--indigo); }
+.cursor-ring { width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 1.5px solid rgba(27, 23, 64, 0.45); }
+.has-cursor .cursor-dot, .has-cursor .cursor-ring { opacity: 1; }
+.has-cursor.cursor-hidden .cursor-dot, .has-cursor.cursor-hidden .cursor-ring { opacity: 0; }
+.cursor-hover .cursor-ring { width: 56px; height: 56px; margin: -28px 0 0 -28px; border-color: var(--orange); background: rgba(242, 92, 5, 0.08); }
+.cursor-hover .cursor-dot { background: var(--orange); }
+.cursor-down .cursor-ring { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
+.has-cursor, .has-cursor a, .has-cursor button, .has-cursor summary, .has-cursor label { cursor: none; }
+.has-cursor input, .has-cursor textarea, .has-cursor select { cursor: auto; }
+/* Sur les zones sombres, le curseur passe en clair */
+.cursor-dark .cursor-dot { background: var(--on-indigo); }
+.cursor-dark .cursor-ring { border-color: rgba(245, 239, 227, 0.6); }
+.cursor-dark.cursor-hover .cursor-ring { border-color: var(--orange); }
+
+/* ---------- 10. Retour en haut ---------- */
+.to-top {
+  position: fixed; right: 20px; bottom: 20px; z-index: 240; display: grid; place-items: center; width: 48px; height: 48px; padding: 0;
+  border: 1px solid rgba(245, 239, 227, 0.2); border-radius: 999px; background: var(--indigo); color: var(--on-indigo); cursor: pointer;
+  box-shadow: 0 14px 28px -14px rgba(27, 23, 64, 0.6);
+  opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity 0.3s var(--ease), transform 0.3s var(--ease), visibility 0s linear 0.3s, background-color 0.2s;
+}
+.to-top svg { width: 20px; height: 20px; transition: transform 0.3s var(--ease); }
+.to-top.is-visible { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.to-top:hover { background: var(--indigo-2); }
+.to-top:hover svg { transform: translateY(-3px); }
+@media (max-width: 900px) { body.has-mobile-cta .to-top { bottom: calc(92px + env(safe-area-inset-bottom)); } .to-top { right: 16px; width: 44px; height: 44px; } }
+
+/* ---------- Accessibilité : réduire les animations ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .js-motion [data-reveal] { opacity: 1; transform: none; }
+  [data-tilt], .btn { transform: none !important; }
+  .cursor-dot, .cursor-ring { display: none; }
+}
