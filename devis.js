@@ -107,9 +107,8 @@
       .then(function (res) {
         if (!res || res.error || !res.data || typeof res.data.hashId !== "string") throw new Error("Envoi impossible");
         showSent();
-        if (typeof window.plausible === "function") {
-          window.plausible("Demande de devis", { props: { besoin: need.value === "other" ? "autre" : need.value, page: location.pathname } });
-        }
+        // Défini dans main.js ; une version en cache peut ne pas encore l'avoir
+        if (typeof mesurer === "function") mesurer("Demande de devis", { besoin: need.value === "other" ? "autre" : need.value });
       })
       .catch(function () {
         sending = false;
