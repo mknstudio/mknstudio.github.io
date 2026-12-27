@@ -23,15 +23,19 @@ document.querySelectorAll('[data-offer-end]').forEach(function (el) {
   if (new Date() > new Date(el.dataset.offerEnd + 'T23:59:59') && el.dataset.afterText) el.textContent = el.dataset.afterText;
 });
 
-// Suivi des contacts (Plausible, sans cookie) : appels, e-mails, clics vers le devis.
+// Suivi des contacts (Plausible et PostHog, sans cookie) : appels, e-mails, clics vers le devis.
+function mesurer(nom, precisions) {
+  var props = Object.assign({ page: location.pathname }, precisions);
+  if (typeof window.plausible === "function") window.plausible(nom, { props: props });
+  if (window.posthog && typeof window.posthog.capture === "function") window.posthog.capture(nom, precisions);
+}
 document.addEventListener("click", function (e) {
   var a = e.target.closest && e.target.closest("a[href]");
-  if (!a || typeof window.plausible !== "function") return;
+  if (!a) return;
   var href = a.getAttribute("href");
-  var props = { props: { page: location.pathname } };
-  if (href.indexOf("tel:") === 0) window.plausible("Clic téléphone", props);
-  else if (href.indexOf("mailto:") === 0) window.plausible("Clic e-mail", props);
-  else if (/(devis|quote|angebot)\.html$/.test(href)) window.plausible("Clic devis", props);
+  if (href.indexOf("tel:") === 0) mesurer("Clic téléphone");
+  else if (href.indexOf("mailto:") === 0) mesurer("Clic e-mail");
+  else if (/(devis|quote|angebot)\.html$/.test(href)) mesurer("Clic devis");
 });
 
 // Nettoyage : efface les anciens cookies Google Analytics et le choix du bandeau, devenus inutiles (déc. 2026)
